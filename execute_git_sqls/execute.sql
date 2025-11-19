@@ -1,0 +1,1 @@
+execute immediate from @MY_GITHUB_REPO/branches/developer/hr_csv_files/hr_tables_ddl.sql;
