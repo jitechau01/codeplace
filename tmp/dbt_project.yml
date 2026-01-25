@@ -1,5 +1,5 @@
-name: 'dbt_sales'
-profile: 'dbt_sales'
+name: 'dbt_p360'
+profile: 'dbt_p360'
 
 vars:
   tablename: 'vw_PROJECT_INDICATION_FLAT'

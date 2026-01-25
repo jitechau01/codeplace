@@ -1,0 +1,20 @@
+sources:
+  - name: staging
+    description: "Staging sources for the P360 project" 
+    database: "{{ var('p360_database') }}"
+    schema: "{{ var('staging_schema') }}"
+    tables:
+      - name: MDM_CLINICAL_INDICATION
+        description: "Staging table for CLINICAL_INDICATION data"
+      - name: MDM_FINANCIAL_ORGANIZATION_UNIT
+        description: "Staging table for FINANCIAL_ORGANIZATION_UNIT data"
+      - name: MDM_PROJECT_IND_MASTER
+        description: "Staging table for PROJECT_IND_MASTER data"
+      - name: MDM_PROJECT_MASTER
+        description: "Staging table for PROJECT_MASTER data"
+      - name: INDICATION
+        description: "Staging table for sales INDICATION data"
+      - name: PROJECT
+        description: "Staging table for sales PROJECT data"
+      - name: REF_BASELINE
+        description: "Staging table for sales REF_BASELINE data"
