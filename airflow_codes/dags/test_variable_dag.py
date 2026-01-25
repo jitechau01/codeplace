@@ -3,6 +3,7 @@ from airflow.operators.bash import BashOperator
 from airflow.models import Variable
 
 
+
 snowflake_conn_values = Variable.get(
         "snowflake_conn_values",
         deserialize_json=True,
