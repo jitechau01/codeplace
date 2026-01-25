@@ -14,6 +14,7 @@ def upload_indication_file_to_s3():
     # When you upload an object with a key like myfolder/myfile.txt, S3 automatically creates the myfolder/ prefix if it doesn't already exist
     client.upload_file(Indication_file,bucket_name,f"csv/{filename}")
 
+
 with DAG(
     dag_id='s3_upload_sourcefile_through_boto3',
 ) as dag:

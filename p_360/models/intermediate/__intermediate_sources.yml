@@ -1,8 +1,8 @@
 sources:
-  - name: staging
-    description: "Staging sources for the P360 project" 
-    database: "{{ var('p360_database') }}"
-    schema: "{{ var('staging_schema') }}"
+  - name: mdm
+    description: "Intermediate sources for the P360 project" 
+    database: "working"
+    schema: "srv_mdm_rndmasterdata"
     tables:
       - name: MDM_CLINICAL_INDICATION
         description: "Staging table for CLINICAL_INDICATION data"
@@ -11,7 +11,11 @@ sources:
       - name: MDM_PROJECT_IND_MASTER
         description: "Staging table for PROJECT_IND_MASTER data"
       - name: MDM_PROJECT_MASTER
-        description: "Staging table for PROJECT_MASTER data"
+  - name: srv
+    description: "Staging table for PROJECT_MASTER data"
+    database: "working"
+    schema: "srv_rnd_df"
+    tables:
       - name: INDICATION
         description: "Staging table for sales INDICATION data"
       - name: PROJECT
