@@ -1,0 +1,10 @@
+[2026-01-23T04:29:17.496+0000] {processor.py:161} INFO - Started process (PID=12567) to work on /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/subdags/subdag.py
+[2026-01-23T04:29:17.498+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/subdags/subdag.py for tasks to queue
+[2026-01-23T04:29:17.502+0000] {logging_mixin.py:188} INFO - [2026-01-23T04:29:17.501+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/subdags/subdag.py
+[2026-01-23T04:29:17.506+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/subdags/subdag.py
+[2026-01-23T04:29:17.526+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/subdags/subdag.py took 0.039 seconds
+[2026-01-23T04:30:19.535+0000] {processor.py:161} INFO - Started process (PID=13442) to work on /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/subdags/subdag.py
+[2026-01-23T04:30:19.552+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/subdags/subdag.py for tasks to queue
+[2026-01-23T04:30:19.555+0000] {logging_mixin.py:188} INFO - [2026-01-23T04:30:19.555+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/subdags/subdag.py
+[2026-01-23T04:30:19.559+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/subdags/subdag.py
+[2026-01-23T04:30:19.582+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/subdags/subdag.py took 0.053 seconds

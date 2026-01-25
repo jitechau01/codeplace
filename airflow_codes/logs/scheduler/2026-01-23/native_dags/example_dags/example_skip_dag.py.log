@@ -1,0 +1,7 @@
+[2026-01-23T04:29:28.445+0000] {processor.py:161} INFO - Started process (PID=12737) to work on /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py
+[2026-01-23T04:29:28.447+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2026-01-23T04:29:28.451+0000] {logging_mixin.py:188} INFO - [2026-01-23T04:29:28.450+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py
+[2026-01-23T04:29:28.472+0000] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py
+[2026-01-23T04:29:28.493+0000] {logging_mixin.py:188} INFO - [2026-01-23T04:29:28.492+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T04:29:28.542+0000] {logging_mixin.py:188} INFO - [2026-01-23T04:29:28.542+0000] {dag.py:3947} INFO - Setting next_dagrun for example_skip_dag to 2026-01-22 00:00:00+00:00, run_after=2026-01-23 00:00:00+00:00
+[2026-01-23T04:29:28.618+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/example_skip_dag.py took 0.193 seconds

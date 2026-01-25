@@ -1,0 +1,14 @@
+[2026-01-23T04:29:12.320+0000] {processor.py:161} INFO - Started process (PID=12500) to work on /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-01-23T04:29:12.322+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-01-23T04:29:12.325+0000] {logging_mixin.py:188} INFO - [2026-01-23T04:29:12.325+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-01-23T04:29:12.343+0000] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-01-23T04:29:12.363+0000] {logging_mixin.py:188} INFO - [2026-01-23T04:29:12.362+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T04:29:12.404+0000] {logging_mixin.py:188} INFO - [2026-01-23T04:29:12.403+0000] {dag.py:3947} INFO - Setting next_dagrun for tutorial to 2026-01-22 00:00:00+00:00, run_after=2026-01-23 00:00:00+00:00
+[2026-01-23T04:29:12.475+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.170 seconds
+[2026-01-23T04:30:14.160+0000] {processor.py:161} INFO - Started process (PID=13364) to work on /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-01-23T04:30:14.163+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2026-01-23T04:30:14.167+0000] {logging_mixin.py:188} INFO - [2026-01-23T04:30:14.166+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-01-23T04:30:14.180+0000] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py
+[2026-01-23T04:30:14.301+0000] {logging_mixin.py:188} INFO - [2026-01-23T04:30:14.301+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T04:30:14.318+0000] {logging_mixin.py:188} INFO - [2026-01-23T04:30:14.318+0000] {dag.py:3947} INFO - Setting next_dagrun for tutorial to 2026-01-22 00:00:00+00:00, run_after=2026-01-23 00:00:00+00:00
+[2026-01-23T04:30:14.370+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/tutorial.py took 0.226 seconds

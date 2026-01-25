@@ -1,0 +1,14 @@
+[2026-01-23T04:29:09.650+0000] {processor.py:161} INFO - Started process (PID=12441) to work on /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-01-23T04:29:09.652+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-01-23T04:29:09.654+0000] {logging_mixin.py:188} INFO - [2026-01-23T04:29:09.654+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-01-23T04:29:09.668+0000] {processor.py:840} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-01-23T04:29:09.680+0000] {logging_mixin.py:188} INFO - [2026-01-23T04:29:09.680+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T04:29:09.698+0000] {logging_mixin.py:188} INFO - [2026-01-23T04:29:09.697+0000] {dag.py:3947} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2026-01-23T04:29:09.760+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.119 seconds
+[2026-01-23T04:30:12.031+0000] {processor.py:161} INFO - Started process (PID=13294) to work on /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-01-23T04:30:12.050+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2026-01-23T04:30:12.055+0000] {logging_mixin.py:188} INFO - [2026-01-23T04:30:12.054+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-01-23T04:30:12.079+0000] {processor.py:840} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2026-01-23T04:30:12.280+0000] {logging_mixin.py:188} INFO - [2026-01-23T04:30:12.280+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T04:30:12.294+0000] {logging_mixin.py:188} INFO - [2026-01-23T04:30:12.293+0000] {dag.py:3947} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2026-01-23T04:30:12.323+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.320 seconds

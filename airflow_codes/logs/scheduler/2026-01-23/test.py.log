@@ -1,0 +1,223 @@
+[2026-01-23T06:56:51.117+0000] {processor.py:161} INFO - Started process (PID=57562) to work on /home/cloud/codeplace/airflow_codes/dags/test.py
+[2026-01-23T06:56:51.118+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test.py for tasks to queue
+[2026-01-23T06:56:51.119+0000] {logging_mixin.py:188} INFO - [2026-01-23T06:56:51.119+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test.py
+[2026-01-23T06:56:51.137+0000] {logging_mixin.py:188} INFO - [2026-01-23T06:56:51.132+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test.py", line 6, in <module>
+    snowflake_conn_values = Variable.get(
+                            ^^^^^^^^^^^^^
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/variable.py", line 146, in get
+    obj = json.loads(var_val)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 2 column 19 (char 21)
+[2026-01-23T06:56:51.137+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test.py
+[2026-01-23T06:56:51.154+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test.py took 0.048 seconds
+[2026-01-23T06:56:59.855+0000] {processor.py:161} INFO - Started process (PID=57587) to work on /home/cloud/codeplace/airflow_codes/dags/test.py
+[2026-01-23T06:56:59.863+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test.py for tasks to queue
+[2026-01-23T06:56:59.865+0000] {logging_mixin.py:188} INFO - [2026-01-23T06:56:59.864+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test.py
+[2026-01-23T06:56:59.884+0000] {logging_mixin.py:188} INFO - [2026-01-23T06:56:59.882+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test.py", line 6, in <module>
+    snowflake_conn_values = Variable.get(
+                            ^^^^^^^^^^^^^
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/variable.py", line 146, in get
+    obj = json.loads(var_val)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 2 column 19 (char 21)
+[2026-01-23T06:56:59.885+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test.py
+[2026-01-23T06:56:59.902+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test.py took 0.065 seconds
+[2026-01-23T06:57:13.807+0000] {processor.py:161} INFO - Started process (PID=57675) to work on /home/cloud/codeplace/airflow_codes/dags/test.py
+[2026-01-23T06:57:13.809+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test.py for tasks to queue
+[2026-01-23T06:57:13.810+0000] {logging_mixin.py:188} INFO - [2026-01-23T06:57:13.809+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test.py
+[2026-01-23T06:57:13.827+0000] {logging_mixin.py:188} INFO - [2026-01-23T06:57:13.825+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test.py", line 6, in <module>
+    snowflake_conn_values = Variable.get(
+                            ^^^^^^^^^^^^^
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/variable.py", line 146, in get
+    obj = json.loads(var_val)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 2 column 19 (char 21)
+[2026-01-23T06:57:13.827+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test.py
+[2026-01-23T06:57:13.841+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test.py took 0.042 seconds
+[2026-01-23T06:57:16.791+0000] {processor.py:161} INFO - Started process (PID=57684) to work on /home/cloud/codeplace/airflow_codes/dags/test.py
+[2026-01-23T06:57:16.792+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test.py for tasks to queue
+[2026-01-23T06:57:16.793+0000] {logging_mixin.py:188} INFO - [2026-01-23T06:57:16.793+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test.py
+[2026-01-23T06:57:16.797+0000] {logging_mixin.py:188} INFO - [2026-01-23T06:57:16.796+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test.py", line 12
+    with DAG(
+            ^
+SyntaxError: '(' was never closed
+[2026-01-23T06:57:16.798+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test.py
+[2026-01-23T06:57:16.822+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test.py took 0.041 seconds
+[2026-01-23T06:57:20.310+0000] {processor.py:161} INFO - Started process (PID=57696) to work on /home/cloud/codeplace/airflow_codes/dags/test.py
+[2026-01-23T06:57:20.316+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test.py for tasks to queue
+[2026-01-23T06:57:20.318+0000] {logging_mixin.py:188} INFO - [2026-01-23T06:57:20.318+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test.py
+[2026-01-23T06:57:20.326+0000] {logging_mixin.py:188} INFO - [2026-01-23T06:57:20.324+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test.py", line 12
+    with DAG(
+            ^
+SyntaxError: '(' was never closed
+[2026-01-23T06:57:20.326+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test.py
+[2026-01-23T06:57:20.348+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test.py took 0.054 seconds
+[2026-01-23T06:57:35.748+0000] {processor.py:161} INFO - Started process (PID=57733) to work on /home/cloud/codeplace/airflow_codes/dags/test.py
+[2026-01-23T06:57:35.811+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test.py for tasks to queue
+[2026-01-23T06:57:35.813+0000] {logging_mixin.py:188} INFO - [2026-01-23T06:57:35.812+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test.py
+[2026-01-23T06:57:35.820+0000] {logging_mixin.py:188} INFO - [2026-01-23T06:57:35.818+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test.py", line 12
+    with DAG(
+            ^
+SyntaxError: '(' was never closed
+[2026-01-23T06:57:35.821+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test.py
+[2026-01-23T06:57:35.857+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test.py took 0.125 seconds
+[2026-01-23T06:57:40.073+0000] {processor.py:161} INFO - Started process (PID=57752) to work on /home/cloud/codeplace/airflow_codes/dags/test.py
+[2026-01-23T06:57:40.078+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test.py for tasks to queue
+[2026-01-23T06:57:40.080+0000] {logging_mixin.py:188} INFO - [2026-01-23T06:57:40.079+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test.py
+[2026-01-23T06:57:40.086+0000] {logging_mixin.py:188} INFO - [2026-01-23T06:57:40.084+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test.py", line 12
+    with DAG(
+            ^
+SyntaxError: '(' was never closed
+[2026-01-23T06:57:40.086+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test.py
+[2026-01-23T06:57:40.110+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test.py took 0.051 seconds
+[2026-01-23T06:57:42.739+0000] {processor.py:161} INFO - Started process (PID=57757) to work on /home/cloud/codeplace/airflow_codes/dags/test.py
+[2026-01-23T06:57:42.744+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test.py for tasks to queue
+[2026-01-23T06:57:42.745+0000] {logging_mixin.py:188} INFO - [2026-01-23T06:57:42.744+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test.py
+[2026-01-23T06:57:42.749+0000] {logging_mixin.py:188} INFO - [2026-01-23T06:57:42.748+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test.py", line 12
+    with DAG(
+            ^
+SyntaxError: '(' was never closed
+[2026-01-23T06:57:42.750+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test.py
+[2026-01-23T06:57:42.798+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test.py took 0.072 seconds
+[2026-01-23T06:57:48.803+0000] {processor.py:161} INFO - Started process (PID=57773) to work on /home/cloud/codeplace/airflow_codes/dags/test.py
+[2026-01-23T06:57:48.807+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test.py for tasks to queue
+[2026-01-23T06:57:48.808+0000] {logging_mixin.py:188} INFO - [2026-01-23T06:57:48.808+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test.py
+[2026-01-23T06:57:48.812+0000] {logging_mixin.py:188} INFO - [2026-01-23T06:57:48.811+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test.py", line 12
+    with DAG(
+            ^
+SyntaxError: '(' was never closed
+[2026-01-23T06:57:48.812+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test.py
+[2026-01-23T06:57:48.833+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test.py took 0.038 seconds
+[2026-01-23T06:57:51.138+0000] {processor.py:161} INFO - Started process (PID=57782) to work on /home/cloud/codeplace/airflow_codes/dags/test.py
+[2026-01-23T06:57:51.140+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test.py for tasks to queue
+[2026-01-23T06:57:51.141+0000] {logging_mixin.py:188} INFO - [2026-01-23T06:57:51.140+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test.py
+[2026-01-23T06:57:51.145+0000] {logging_mixin.py:188} INFO - [2026-01-23T06:57:51.144+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test.py", line 14
+    )
+     ^
+SyntaxError: expected ':'
+[2026-01-23T06:57:51.145+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test.py
+[2026-01-23T06:57:51.170+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test.py took 0.042 seconds
+[2026-01-23T06:57:54.892+0000] {processor.py:161} INFO - Started process (PID=57792) to work on /home/cloud/codeplace/airflow_codes/dags/test.py
+[2026-01-23T06:57:54.893+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test.py for tasks to queue
+[2026-01-23T06:57:54.894+0000] {logging_mixin.py:188} INFO - [2026-01-23T06:57:54.894+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test.py
+[2026-01-23T06:57:54.906+0000] {logging_mixin.py:188} INFO - [2026-01-23T06:57:54.905+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test.py", line 6, in <module>
+    snowflake_conn_values = Variable.get(
+                            ^^^^^^^^^^^^^
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/variable.py", line 146, in get
+    obj = json.loads(var_val)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 2 column 19 (char 21)
+[2026-01-23T06:57:54.907+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test.py
+[2026-01-23T06:57:54.923+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test.py took 0.037 seconds

@@ -1,0 +1,7 @@
+[2026-01-23T04:29:27.070+0000] {processor.py:161} INFO - Started process (PID=12701) to work on /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2026-01-23T04:29:27.075+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/example_time_delta_sensor_async.py for tasks to queue
+[2026-01-23T04:29:27.082+0000] {logging_mixin.py:188} INFO - [2026-01-23T04:29:27.081+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2026-01-23T04:29:27.104+0000] {processor.py:840} INFO - DAG(s) 'example_time_delta_sensor_async' retrieved from /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/example_time_delta_sensor_async.py
+[2026-01-23T04:29:27.133+0000] {logging_mixin.py:188} INFO - [2026-01-23T04:29:27.133+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T04:29:27.171+0000] {logging_mixin.py:188} INFO - [2026-01-23T04:29:27.171+0000] {dag.py:3947} INFO - Setting next_dagrun for example_time_delta_sensor_async to None, run_after=None
+[2026-01-23T04:29:27.272+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/example_time_delta_sensor_async.py took 0.226 seconds

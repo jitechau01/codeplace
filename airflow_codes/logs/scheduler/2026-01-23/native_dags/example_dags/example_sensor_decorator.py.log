@@ -1,0 +1,7 @@
+[2026-01-23T04:29:33.597+0000] {processor.py:161} INFO - Started process (PID=12753) to work on /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/example_sensor_decorator.py
+[2026-01-23T04:29:33.600+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/example_sensor_decorator.py for tasks to queue
+[2026-01-23T04:29:33.605+0000] {logging_mixin.py:188} INFO - [2026-01-23T04:29:33.604+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/example_sensor_decorator.py
+[2026-01-23T04:29:33.623+0000] {processor.py:840} INFO - DAG(s) 'example_sensor_decorator' retrieved from /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/example_sensor_decorator.py
+[2026-01-23T04:29:33.640+0000] {logging_mixin.py:188} INFO - [2026-01-23T04:29:33.640+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T04:29:33.667+0000] {logging_mixin.py:188} INFO - [2026-01-23T04:29:33.666+0000] {dag.py:3947} INFO - Setting next_dagrun for example_sensor_decorator to None, run_after=None
+[2026-01-23T04:29:33.724+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/example_sensor_decorator.py took 0.144 seconds

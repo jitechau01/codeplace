@@ -1,0 +1,7 @@
+[2026-01-23T04:30:04.438+0000] {processor.py:161} INFO - Started process (PID=13209) to work on /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/example_display_name.py
+[2026-01-23T04:30:04.441+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/example_display_name.py for tasks to queue
+[2026-01-23T04:30:04.445+0000] {logging_mixin.py:188} INFO - [2026-01-23T04:30:04.444+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/example_display_name.py
+[2026-01-23T04:30:04.464+0000] {processor.py:840} INFO - DAG(s) 'example_display_name' retrieved from /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/example_display_name.py
+[2026-01-23T04:30:04.587+0000] {logging_mixin.py:188} INFO - [2026-01-23T04:30:04.587+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T04:30:04.599+0000] {logging_mixin.py:188} INFO - [2026-01-23T04:30:04.599+0000] {dag.py:3947} INFO - Setting next_dagrun for example_display_name to None, run_after=None
+[2026-01-23T04:30:04.641+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/example_display_name.py took 0.217 seconds

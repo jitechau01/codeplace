@@ -1,0 +1,14 @@
+[2026-01-23T04:29:13.590+0000] {processor.py:161} INFO - Started process (PID=12501) to work on /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-01-23T04:29:13.592+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-01-23T04:29:13.596+0000] {logging_mixin.py:188} INFO - [2026-01-23T04:29:13.596+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-01-23T04:29:13.616+0000] {processor.py:840} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-01-23T04:29:13.652+0000] {logging_mixin.py:188} INFO - [2026-01-23T04:29:13.651+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T04:29:13.691+0000] {logging_mixin.py:188} INFO - [2026-01-23T04:29:13.690+0000] {dag.py:3947} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-01-23T04:29:13.938+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.359 seconds
+[2026-01-23T04:30:15.519+0000] {processor.py:161} INFO - Started process (PID=13365) to work on /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-01-23T04:30:15.540+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/tutorial_taskflow_api.py for tasks to queue
+[2026-01-23T04:30:15.547+0000] {logging_mixin.py:188} INFO - [2026-01-23T04:30:15.545+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-01-23T04:30:15.574+0000] {processor.py:840} INFO - DAG(s) 'tutorial_taskflow_api' retrieved from /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/tutorial_taskflow_api.py
+[2026-01-23T04:30:15.720+0000] {logging_mixin.py:188} INFO - [2026-01-23T04:30:15.720+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T04:30:15.730+0000] {logging_mixin.py:188} INFO - [2026-01-23T04:30:15.730+0000] {dag.py:3947} INFO - Setting next_dagrun for tutorial_taskflow_api to None, run_after=None
+[2026-01-23T04:30:15.784+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/tutorial_taskflow_api.py took 0.279 seconds

@@ -1,0 +1,29 @@
+[2026-01-23T11:30:16.596+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-01-23T11:30:16.617+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: s3_to_snowflake_load.run_copy_into_snowflake manual__2026-01-23T11:30:12.595849+00:00 [queued]>
+[2026-01-23T11:30:16.629+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: s3_to_snowflake_load.run_copy_into_snowflake manual__2026-01-23T11:30:12.595849+00:00 [queued]>
+[2026-01-23T11:30:16.630+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-01-23T11:30:16.651+0000] {taskinstance.py:2330} INFO - Executing <Task(SnowflakeOperator): run_copy_into_snowflake> on 2026-01-23 11:30:12.595849+00:00
+[2026-01-23T11:30:16.663+0000] {logging_mixin.py:188} WARNING - /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/task/task_runner/standard_task_runner.py:62 DeprecationWarning: This process (pid=95132) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-01-23T11:30:16.664+0000] {standard_task_runner.py:64} INFO - Started process 95150 to run task
+[2026-01-23T11:30:16.663+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 's3_to_snowflake_load', 'run_copy_into_snowflake', 'manual__2026-01-23T11:30:12.595849+00:00', '--job-id', '32', '--raw', '--subdir', 'DAGS_FOLDER/s3_to_snowflake_load.py', '--cfg-path', '/tmp/tmpnadh123l']
+[2026-01-23T11:30:16.666+0000] {standard_task_runner.py:91} INFO - Job 32: Subtask run_copy_into_snowflake
+[2026-01-23T11:30:16.729+0000] {task_command.py:426} INFO - Running <TaskInstance: s3_to_snowflake_load.run_copy_into_snowflake manual__2026-01-23T11:30:12.595849+00:00 [running]> on host DESKTOP-OGBECNS.localdomain
+[2026-01-23T11:30:16.818+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='Airflow' AIRFLOW_CTX_DAG_ID='s3_to_snowflake_load' AIRFLOW_CTX_TASK_ID='run_copy_into_snowflake' AIRFLOW_CTX_EXECUTION_DATE='2026-01-23T11:30:12.595849+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-01-23T11:30:12.595849+00:00'
+[2026-01-23T11:30:16.820+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-01-23T11:30:16.856+0000] {sql.py:282} INFO - Executing:  COPY INTO PROJECT_INDICATION_FLAT FROM @s3_csv/VW_PROJECT_INDICATION_FLAT_20260123T102327.csv 
+        FILE_FORMAT = (type='csv' skip_header=1 field_optionally_enclosed_by='"') 
+[2026-01-23T11:30:16.868+0000] {base.py:84} INFO - Using connection ID 'snowflake_conn_id' for task execution.
+[2026-01-23T11:30:16.917+0000] {base.py:84} INFO - Using connection ID 'snowflake_conn_id' for task execution.
+[2026-01-23T11:30:16.919+0000] {connection.py:611} INFO - Snowflake Connector for Python Version: 4.2.0, Python Version: 3.12.3, Platform: Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39
+[2026-01-23T11:30:16.920+0000] {connection.py:1695} INFO - Connecting to GLOBAL Snowflake domain
+[2026-01-23T11:30:17.171+0000] {credentials.py:1278} INFO - Found credentials in shared credentials file: ~/.aws/credentials
+[2026-01-23T11:30:19.257+0000] {sql.py:495} INFO - Running statement: COPY INTO PROJECT_INDICATION_FLAT FROM @s3_csv/VW_PROJECT_INDICATION_FLAT_20260123T102327.csv 
+        FILE_FORMAT = (type='csv' skip_header=1 field_optionally_enclosed_by='"'), parameters: None
+[2026-01-23T11:30:21.363+0000] {sql.py:504} INFO - Rows affected: 1
+[2026-01-23T11:30:21.364+0000] {snowflake.py:422} INFO - Rows affected: 1
+[2026-01-23T11:30:21.364+0000] {snowflake.py:423} INFO - Snowflake query id: 01c1ec32-0004-55aa-000b-1a3e00014e12
+[2026-01-23T11:30:22.524+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-01-23T11:30:22.541+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=s3_to_snowflake_load, task_id=run_copy_into_snowflake, run_id=manual__2026-01-23T11:30:12.595849+00:00, execution_date=20260123T113012, start_date=20260123T113016, end_date=20260123T113022
+[2026-01-23T11:30:22.591+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-01-23T11:30:22.598+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-01-23T11:30:22.599+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

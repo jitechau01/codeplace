@@ -1,0 +1,7 @@
+[2026-01-23T04:30:08.726+0000] {processor.py:161} INFO - Started process (PID=13285) to work on /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/example_branch_python_dop_operator_3.py
+[2026-01-23T04:30:08.728+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/example_branch_python_dop_operator_3.py for tasks to queue
+[2026-01-23T04:30:08.734+0000] {logging_mixin.py:188} INFO - [2026-01-23T04:30:08.733+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/example_branch_python_dop_operator_3.py
+[2026-01-23T04:30:08.755+0000] {processor.py:840} INFO - DAG(s) 'example_branch_dop_operator_v3' retrieved from /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/example_branch_python_dop_operator_3.py
+[2026-01-23T04:30:08.931+0000] {logging_mixin.py:188} INFO - [2026-01-23T04:30:08.930+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T04:30:08.963+0000] {logging_mixin.py:188} INFO - [2026-01-23T04:30:08.963+0000] {dag.py:3947} INFO - Setting next_dagrun for example_branch_dop_operator_v3 to 2026-01-23 04:29:00+00:00, run_after=2026-01-23 04:30:00+00:00
+[2026-01-23T04:30:09.002+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/example_branch_python_dop_operator_3.py took 0.291 seconds

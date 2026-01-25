@@ -1,0 +1,7 @@
+[2026-01-23T04:30:09.494+0000] {processor.py:161} INFO - Started process (PID=13286) to work on /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-01-23T04:30:09.495+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2026-01-23T04:30:09.498+0000] {logging_mixin.py:188} INFO - [2026-01-23T04:30:09.497+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-01-23T04:30:09.515+0000] {processor.py:840} INFO - DAG(s) 'example_complex' retrieved from /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py
+[2026-01-23T04:30:09.725+0000] {logging_mixin.py:188} INFO - [2026-01-23T04:30:09.725+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T04:30:09.744+0000] {logging_mixin.py:188} INFO - [2026-01-23T04:30:09.744+0000] {dag.py:3947} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2026-01-23T04:30:09.824+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/example_complex.py took 0.339 seconds

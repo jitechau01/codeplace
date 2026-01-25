@@ -1,0 +1,8 @@
+[2026-01-23T04:29:38.959+0000] {processor.py:161} INFO - Started process (PID=12798) to work on /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-01-23T04:29:38.961+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/example_python_decorator.py for tasks to queue
+[2026-01-23T04:29:38.964+0000] {logging_mixin.py:188} INFO - [2026-01-23T04:29:38.963+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-01-23T04:29:39.033+0000] {logging_mixin.py:188} INFO - [2026-01-23T04:29:39.033+0000] {example_python_decorator.py:80} WARNING - The virtalenv_python example task requires virtualenv, please install it.
+[2026-01-23T04:29:39.036+0000] {processor.py:840} INFO - DAG(s) 'example_python_decorator' retrieved from /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/example_python_decorator.py
+[2026-01-23T04:29:39.165+0000] {logging_mixin.py:188} INFO - [2026-01-23T04:29:39.165+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T04:29:39.176+0000] {logging_mixin.py:188} INFO - [2026-01-23T04:29:39.175+0000] {dag.py:3947} INFO - Setting next_dagrun for example_python_decorator to None, run_after=None
+[2026-01-23T04:29:39.206+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/example_python_decorator.py took 0.257 seconds

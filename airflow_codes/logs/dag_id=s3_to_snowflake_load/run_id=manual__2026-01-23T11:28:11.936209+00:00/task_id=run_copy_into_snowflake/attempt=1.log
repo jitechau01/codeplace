@@ -1,0 +1,58 @@
+[2026-01-23T11:28:16.649+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-01-23T11:28:16.683+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: s3_to_snowflake_load.run_copy_into_snowflake manual__2026-01-23T11:28:11.936209+00:00 [queued]>
+[2026-01-23T11:28:16.694+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: s3_to_snowflake_load.run_copy_into_snowflake manual__2026-01-23T11:28:11.936209+00:00 [queued]>
+[2026-01-23T11:28:16.695+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-01-23T11:28:16.717+0000] {taskinstance.py:2330} INFO - Executing <Task(SnowflakeOperator): run_copy_into_snowflake> on 2026-01-23 11:28:11.936209+00:00
+[2026-01-23T11:28:16.732+0000] {logging_mixin.py:188} WARNING - /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/task/task_runner/standard_task_runner.py:62 DeprecationWarning: This process (pid=94288) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-01-23T11:28:16.735+0000] {standard_task_runner.py:64} INFO - Started process 94360 to run task
+[2026-01-23T11:28:16.731+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 's3_to_snowflake_load', 'run_copy_into_snowflake', 'manual__2026-01-23T11:28:11.936209+00:00', '--job-id', '31', '--raw', '--subdir', 'DAGS_FOLDER/s3_to_snowflake_load.py', '--cfg-path', '/tmp/tmpwxzboayy']
+[2026-01-23T11:28:16.736+0000] {standard_task_runner.py:91} INFO - Job 31: Subtask run_copy_into_snowflake
+[2026-01-23T11:28:16.812+0000] {task_command.py:426} INFO - Running <TaskInstance: s3_to_snowflake_load.run_copy_into_snowflake manual__2026-01-23T11:28:11.936209+00:00 [running]> on host DESKTOP-OGBECNS.localdomain
+[2026-01-23T11:28:16.928+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='Airflow' AIRFLOW_CTX_DAG_ID='s3_to_snowflake_load' AIRFLOW_CTX_TASK_ID='run_copy_into_snowflake' AIRFLOW_CTX_EXECUTION_DATE='2026-01-23T11:28:11.936209+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-01-23T11:28:11.936209+00:00'
+[2026-01-23T11:28:16.930+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-01-23T11:28:16.966+0000] {sql.py:282} INFO - Executing: COPY INTO PROJECT_INDICATION_FLAT FROM @s3_csv/VW_PROJECT_INDICATION_FLAT_20260123T102327.csv 
+        FILE_FORMAT = (type='csv' skip_header=1 field_optionally_enclosed_by='"';
+[2026-01-23T11:28:16.976+0000] {base.py:84} INFO - Using connection ID 'snowflake_conn_id' for task execution.
+[2026-01-23T11:28:17.023+0000] {base.py:84} INFO - Using connection ID 'snowflake_conn_id' for task execution.
+[2026-01-23T11:28:17.024+0000] {connection.py:611} INFO - Snowflake Connector for Python Version: 4.2.0, Python Version: 3.12.3, Platform: Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39
+[2026-01-23T11:28:17.026+0000] {connection.py:1695} INFO - Connecting to GLOBAL Snowflake domain
+[2026-01-23T11:28:17.268+0000] {credentials.py:1278} INFO - Found credentials in shared credentials file: ~/.aws/credentials
+[2026-01-23T11:28:19.226+0000] {sql.py:495} INFO - Running statement: COPY INTO PROJECT_INDICATION_FLAT FROM @s3_csv/VW_PROJECT_INDICATION_FLAT_20260123T102327.csv 
+        FILE_FORMAT = (type='csv' skip_header=1 field_optionally_enclosed_by='"';, parameters: None
+[2026-01-23T11:28:20.054+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-01-23T11:28:20.055+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/providers/common/sql/operators/sql.py", line 288, in execute
+    output = hook.run(
+             ^^^^^^^^^
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/providers/snowflake/hooks/snowflake.py", line 410, in run
+    self._run_command(cur, sql_statement, parameters)  # type: ignore[attr-defined]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/providers/common/sql/hooks/sql.py", line 500, in _run_command
+    cur.execute(sql_statement)
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/snowflake/connector/cursor.py", line 1142, in execute
+    Error.errorhandler_wrapper(self.connection, self, error_class, errvalue)
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/snowflake/connector/errors.py", line 298, in errorhandler_wrapper
+    handed_over = Error.hand_to_other_handler(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/snowflake/connector/errors.py", line 354, in hand_to_other_handler
+    cursor.errorhandler(connection, cursor, error_class, error_value)
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/snowflake/connector/errors.py", line 229, in default_errorhandler
+    raise error_class(
+snowflake.connector.errors.ProgrammingError: 001003 (42000): 01c1ec30-0004-55a9-000b-1a3e00016212: SQL compilation error:
+syntax error line 2 at position 80 unexpected ';'.
+[2026-01-23T11:28:20.064+0000] {taskinstance.py:1206} INFO - Marking task as FAILED. dag_id=s3_to_snowflake_load, task_id=run_copy_into_snowflake, run_id=manual__2026-01-23T11:28:11.936209+00:00, execution_date=20260123T112811, start_date=20260123T112816, end_date=20260123T112820
+[2026-01-23T11:28:20.088+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 31 for task run_copy_into_snowflake (001003 (42000): 01c1ec30-0004-55a9-000b-1a3e00016212: SQL compilation error:
+syntax error line 2 at position 80 unexpected ';'.; 94360)
+[2026-01-23T11:28:20.126+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 1
+[2026-01-23T11:28:20.144+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-01-23T11:28:20.145+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

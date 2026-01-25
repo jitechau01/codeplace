@@ -1,0 +1,18 @@
+[2026-01-23T06:43:03.443+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-01-23T06:43:03.461+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: s3_upload_indication_file.upload_indication_file_to_s3 manual__2026-01-23T06:43:00.752649+00:00 [queued]>
+[2026-01-23T06:43:03.466+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: s3_upload_indication_file.upload_indication_file_to_s3 manual__2026-01-23T06:43:00.752649+00:00 [queued]>
+[2026-01-23T06:43:03.466+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-01-23T06:43:03.484+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): upload_indication_file_to_s3> on 2026-01-23 06:43:00.752649+00:00
+[2026-01-23T06:43:03.488+0000] {standard_task_runner.py:64} INFO - Started process 54030 to run task
+[2026-01-23T06:43:03.492+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 's3_upload_indication_file', 'upload_indication_file_to_s3', 'manual__2026-01-23T06:43:00.752649+00:00', '--job-id', '15', '--raw', '--subdir', 'DAGS_FOLDER/s3_upload_sourcefile.py', '--cfg-path', '/tmp/tmpuv4h08tq']
+[2026-01-23T06:43:03.495+0000] {standard_task_runner.py:91} INFO - Job 15: Subtask upload_indication_file_to_s3
+[2026-01-23T06:43:03.547+0000] {task_command.py:426} INFO - Running <TaskInstance: s3_upload_indication_file.upload_indication_file_to_s3 manual__2026-01-23T06:43:00.752649+00:00 [running]> on host DESKTOP-OGBECNS.localdomain
+[2026-01-23T06:43:03.624+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='s3_upload_indication_file' AIRFLOW_CTX_TASK_ID='upload_indication_file_to_s3' AIRFLOW_CTX_EXECUTION_DATE='2026-01-23T06:43:00.752649+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-01-23T06:43:00.752649+00:00'
+[2026-01-23T06:43:03.625+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-01-23T06:43:03.660+0000] {credentials.py:1278} INFO - Found credentials in shared credentials file: ~/.aws/credentials
+[2026-01-23T06:43:06.410+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-01-23T06:43:06.410+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-01-23T06:43:06.414+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=s3_upload_indication_file, task_id=upload_indication_file_to_s3, run_id=manual__2026-01-23T06:43:00.752649+00:00, execution_date=20260123T064300, start_date=20260123T064303, end_date=20260123T064306
+[2026-01-23T06:43:06.438+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-01-23T06:43:06.447+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-01-23T06:43:06.447+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

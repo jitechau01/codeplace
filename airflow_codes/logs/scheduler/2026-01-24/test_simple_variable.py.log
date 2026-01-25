@@ -1,0 +1,493 @@
+[2026-01-24T02:16:55.265+0000] {processor.py:161} INFO - Started process (PID=129642) to work on /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:16:55.269+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py for tasks to queue
+[2026-01-24T02:16:55.276+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:16:55.275+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:16:55.292+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:16:55.283+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py", line 4
+    def print_variable(**kwargs):
+                                 ^
+IndentationError: expected an indented block after function definition on line 4
+[2026-01-24T02:16:55.293+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:16:55.367+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py took 0.128 seconds
+[2026-01-24T02:17:25.609+0000] {processor.py:161} INFO - Started process (PID=129737) to work on /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:17:25.614+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py for tasks to queue
+[2026-01-24T02:17:25.615+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:17:25.614+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:17:25.618+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:17:25.617+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py", line 4
+    def print_variable(**kwargs):
+                                 ^
+IndentationError: expected an indented block after function definition on line 4
+[2026-01-24T02:17:25.618+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:17:25.644+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py took 0.039 seconds
+[2026-01-24T02:17:55.900+0000] {processor.py:161} INFO - Started process (PID=129810) to work on /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:17:55.905+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py for tasks to queue
+[2026-01-24T02:17:55.906+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:17:55.906+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:17:55.909+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:17:55.908+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py", line 4
+    def print_variable(**kwargs):
+                                 ^
+IndentationError: expected an indented block after function definition on line 4
+[2026-01-24T02:17:55.909+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:17:55.930+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py took 0.035 seconds
+[2026-01-24T02:18:26.215+0000] {processor.py:161} INFO - Started process (PID=129828) to work on /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:18:26.221+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py for tasks to queue
+[2026-01-24T02:18:26.221+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:18:26.221+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:18:26.224+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:18:26.223+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py", line 4
+    def print_variable(**kwargs):
+                                 ^
+IndentationError: expected an indented block after function definition on line 4
+[2026-01-24T02:18:26.224+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:18:26.247+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py took 0.038 seconds
+[2026-01-24T02:18:56.877+0000] {processor.py:161} INFO - Started process (PID=129909) to work on /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:18:56.878+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py for tasks to queue
+[2026-01-24T02:18:56.879+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:18:56.879+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:18:56.882+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:18:56.881+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py", line 4
+    def print_variable(**kwargs):
+                                 ^
+IndentationError: expected an indented block after function definition on line 4
+[2026-01-24T02:18:56.883+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:18:56.906+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py took 0.034 seconds
+[2026-01-24T02:19:27.104+0000] {processor.py:161} INFO - Started process (PID=130091) to work on /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:19:27.106+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py for tasks to queue
+[2026-01-24T02:19:27.107+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:19:27.107+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:19:27.112+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:19:27.110+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py", line 4
+    def print_variable(**kwargs):
+                                 ^
+IndentationError: expected an indented block after function definition on line 4
+[2026-01-24T02:19:27.113+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:19:27.150+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py took 0.054 seconds
+[2026-01-24T02:19:58.166+0000] {processor.py:161} INFO - Started process (PID=130330) to work on /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:19:58.167+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py for tasks to queue
+[2026-01-24T02:19:58.167+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:19:58.167+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:19:58.171+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:19:58.170+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py", line 4
+    def print_variable(**kwargs):
+                                 ^
+IndentationError: expected an indented block after function definition on line 4
+[2026-01-24T02:19:58.171+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:19:58.190+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py took 0.030 seconds
+[2026-01-24T02:20:29.086+0000] {processor.py:161} INFO - Started process (PID=130431) to work on /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:20:29.090+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py for tasks to queue
+[2026-01-24T02:20:29.091+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:20:29.091+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:20:29.094+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:20:29.093+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py", line 4
+    def print_variable(**kwargs):
+                                 ^
+IndentationError: expected an indented block after function definition on line 4
+[2026-01-24T02:20:29.095+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:20:29.116+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py took 0.035 seconds
+[2026-01-24T02:21:00.066+0000] {processor.py:161} INFO - Started process (PID=130594) to work on /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:21:00.067+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py for tasks to queue
+[2026-01-24T02:21:00.068+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:21:00.067+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:21:00.070+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:21:00.069+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py", line 4
+    def print_variable(**kwargs):
+                                 ^
+IndentationError: expected an indented block after function definition on line 4
+[2026-01-24T02:21:00.070+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:21:00.089+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py took 0.028 seconds
+[2026-01-24T02:21:31.086+0000] {processor.py:161} INFO - Started process (PID=130689) to work on /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:21:31.091+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py for tasks to queue
+[2026-01-24T02:21:31.092+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:21:31.092+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:21:31.095+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:21:31.094+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py", line 4
+    def print_variable(**kwargs):
+                                 ^
+IndentationError: expected an indented block after function definition on line 4
+[2026-01-24T02:21:31.095+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:21:31.115+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py took 0.034 seconds
+[2026-01-24T02:22:01.759+0000] {processor.py:161} INFO - Started process (PID=130856) to work on /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:22:01.761+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py for tasks to queue
+[2026-01-24T02:22:01.763+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:22:01.762+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:22:01.769+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:22:01.767+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py", line 4
+    def print_variable(**kwargs):
+                                 ^
+IndentationError: expected an indented block after function definition on line 4
+[2026-01-24T02:22:01.770+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:22:01.798+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py took 0.051 seconds
+[2026-01-24T02:22:32.538+0000] {processor.py:161} INFO - Started process (PID=131031) to work on /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:22:32.541+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py for tasks to queue
+[2026-01-24T02:22:32.542+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:22:32.541+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:22:32.545+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:22:32.544+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py", line 4
+    def print_variable(**kwargs):
+                                 ^
+IndentationError: expected an indented block after function definition on line 4
+[2026-01-24T02:22:32.546+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:22:32.570+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py took 0.040 seconds
+[2026-01-24T02:23:03.417+0000] {processor.py:161} INFO - Started process (PID=131194) to work on /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:23:03.422+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py for tasks to queue
+[2026-01-24T02:23:03.423+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:23:03.423+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:23:03.426+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:23:03.425+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py", line 4
+    def print_variable(**kwargs):
+                                 ^
+IndentationError: expected an indented block after function definition on line 4
+[2026-01-24T02:23:03.427+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:23:03.451+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py took 0.047 seconds
+[2026-01-24T02:23:33.917+0000] {processor.py:161} INFO - Started process (PID=131302) to work on /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:23:33.922+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py for tasks to queue
+[2026-01-24T02:23:33.923+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:23:33.923+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:23:33.925+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:23:33.925+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py", line 4
+    def print_variable(**kwargs):
+                                 ^
+IndentationError: expected an indented block after function definition on line 4
+[2026-01-24T02:23:33.926+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:23:33.945+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py took 0.033 seconds
+[2026-01-24T02:24:04.541+0000] {processor.py:161} INFO - Started process (PID=131459) to work on /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:24:04.542+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py for tasks to queue
+[2026-01-24T02:24:04.544+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:24:04.543+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:24:04.547+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:24:04.546+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py", line 4
+    def print_variable(**kwargs):
+                                 ^
+IndentationError: expected an indented block after function definition on line 4
+[2026-01-24T02:24:04.547+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:24:04.569+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py took 0.036 seconds
+[2026-01-24T02:24:35.158+0000] {processor.py:161} INFO - Started process (PID=131558) to work on /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:24:35.163+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py for tasks to queue
+[2026-01-24T02:24:35.163+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:24:35.163+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:24:35.166+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:24:35.165+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py", line 4
+    def print_variable(**kwargs):
+                                 ^
+IndentationError: expected an indented block after function definition on line 4
+[2026-01-24T02:24:35.166+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:24:35.187+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py took 0.034 seconds
+[2026-01-24T02:25:06.095+0000] {processor.py:161} INFO - Started process (PID=131717) to work on /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:25:06.101+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py for tasks to queue
+[2026-01-24T02:25:06.104+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:25:06.102+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:25:06.110+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:25:06.108+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py", line 4
+    def print_variable(**kwargs):
+                                 ^
+IndentationError: expected an indented block after function definition on line 4
+[2026-01-24T02:25:06.111+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:25:06.142+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py took 0.065 seconds
+[2026-01-24T02:25:36.331+0000] {processor.py:161} INFO - Started process (PID=131818) to work on /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:25:36.336+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py for tasks to queue
+[2026-01-24T02:25:36.337+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:25:36.337+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:25:36.341+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:25:36.339+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py", line 4
+    def print_variable(**kwargs):
+                                 ^
+IndentationError: expected an indented block after function definition on line 4
+[2026-01-24T02:25:36.341+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:25:36.363+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py took 0.043 seconds
+[2026-01-24T02:26:06.670+0000] {processor.py:161} INFO - Started process (PID=132063) to work on /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:26:06.671+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py for tasks to queue
+[2026-01-24T02:26:06.672+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:26:06.671+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:26:06.674+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:26:06.673+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py", line 4
+    def print_variable(**kwargs):
+                                 ^
+IndentationError: expected an indented block after function definition on line 4
+[2026-01-24T02:26:06.675+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:26:06.697+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py took 0.038 seconds
+[2026-01-24T02:26:37.512+0000] {processor.py:161} INFO - Started process (PID=132162) to work on /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:26:37.514+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py for tasks to queue
+[2026-01-24T02:26:37.516+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:26:37.516+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:26:37.522+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:26:37.520+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py", line 4
+    def print_variable(**kwargs):
+                                 ^
+IndentationError: expected an indented block after function definition on line 4
+[2026-01-24T02:26:37.523+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:26:37.549+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py took 0.050 seconds
+[2026-01-24T02:27:08.092+0000] {processor.py:161} INFO - Started process (PID=132321) to work on /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:27:08.093+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py for tasks to queue
+[2026-01-24T02:27:08.094+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:27:08.094+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:27:08.097+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:27:08.096+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py", line 4
+    def print_variable(**kwargs):
+                                 ^
+IndentationError: expected an indented block after function definition on line 4
+[2026-01-24T02:27:08.098+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:27:08.118+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py took 0.032 seconds
+[2026-01-24T02:27:38.788+0000] {processor.py:161} INFO - Started process (PID=132543) to work on /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:27:38.794+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py for tasks to queue
+[2026-01-24T02:27:38.795+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:27:38.795+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:27:38.799+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:27:38.798+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py", line 4
+    def print_variable(**kwargs):
+                                 ^
+IndentationError: expected an indented block after function definition on line 4
+[2026-01-24T02:27:38.799+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:27:38.823+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py took 0.045 seconds
+[2026-01-24T02:28:09.549+0000] {processor.py:161} INFO - Started process (PID=132702) to work on /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:28:09.549+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py for tasks to queue
+[2026-01-24T02:28:09.550+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:28:09.550+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:28:09.552+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:28:09.552+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py", line 4
+    def print_variable(**kwargs):
+                                 ^
+IndentationError: expected an indented block after function definition on line 4
+[2026-01-24T02:28:09.553+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:28:09.575+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py took 0.031 seconds
+[2026-01-24T02:28:40.401+0000] {processor.py:161} INFO - Started process (PID=132810) to work on /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:28:40.403+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py for tasks to queue
+[2026-01-24T02:28:40.404+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:28:40.403+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:28:40.406+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:28:40.406+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py", line 4
+    def print_variable(**kwargs):
+                                 ^
+IndentationError: expected an indented block after function definition on line 4
+[2026-01-24T02:28:40.407+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:28:40.426+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py took 0.029 seconds
+[2026-01-24T02:29:11.739+0000] {processor.py:161} INFO - Started process (PID=133038) to work on /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:29:11.741+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py for tasks to queue
+[2026-01-24T02:29:11.743+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:29:11.742+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:29:11.745+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:29:11.744+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py", line 4
+    def print_variable(**kwargs):
+                                 ^
+IndentationError: expected an indented block after function definition on line 4
+[2026-01-24T02:29:11.745+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:29:11.764+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py took 0.039 seconds
+[2026-01-24T02:29:42.778+0000] {processor.py:161} INFO - Started process (PID=133170) to work on /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:29:42.782+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py for tasks to queue
+[2026-01-24T02:29:42.783+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:29:42.782+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:29:42.785+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:29:42.784+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py", line 4
+    def print_variable(**kwargs):
+                                 ^
+IndentationError: expected an indented block after function definition on line 4
+[2026-01-24T02:29:42.786+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:29:42.805+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py took 0.033 seconds
+[2026-01-24T02:30:12.990+0000] {processor.py:161} INFO - Started process (PID=133363) to work on /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:30:12.990+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py for tasks to queue
+[2026-01-24T02:30:12.991+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:30:12.991+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:30:12.994+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:30:12.993+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py", line 4
+    def print_variable(**kwargs):
+                                 ^
+IndentationError: expected an indented block after function definition on line 4
+[2026-01-24T02:30:12.994+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:30:13.018+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py took 0.034 seconds
+[2026-01-24T02:30:44.940+0000] {processor.py:161} INFO - Started process (PID=133553) to work on /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:30:44.946+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py for tasks to queue
+[2026-01-24T02:30:44.947+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:30:44.946+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:30:44.951+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:30:44.950+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py", line 4
+    def print_variable(**kwargs):
+                                 ^
+IndentationError: expected an indented block after function definition on line 4
+[2026-01-24T02:30:44.951+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:30:44.980+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py took 0.058 seconds
+[2026-01-24T02:31:15.822+0000] {processor.py:161} INFO - Started process (PID=133821) to work on /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:31:15.823+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py for tasks to queue
+[2026-01-24T02:31:15.824+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:31:15.824+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:31:15.827+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:31:15.826+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1129, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1059, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py", line 4
+    def print_variable(**kwargs):
+                                 ^
+IndentationError: expected an indented block after function definition on line 4
+[2026-01-24T02:31:15.827+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py
+[2026-01-24T02:31:15.848+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_simple_variable.py took 0.031 seconds

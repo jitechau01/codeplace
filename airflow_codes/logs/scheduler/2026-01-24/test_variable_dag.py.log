@@ -1,0 +1,754 @@
+[2026-01-24T02:16:56.600+0000] {processor.py:161} INFO - Started process (PID=129643) to work on /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:16:56.603+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py for tasks to queue
+[2026-01-24T02:16:56.606+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:16:56.605+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:16:56.658+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:16:56.652+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py", line 6, in <module>
+    snowflake_conn_values = Variable.get(
+                            ^^^^^^^^^^^^^
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/variable.py", line 146, in get
+    obj = json.loads(var_val)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 2 column 19 (char 21)
+[2026-01-24T02:16:56.659+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:16:56.710+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py took 0.140 seconds
+[2026-01-24T02:17:26.949+0000] {processor.py:161} INFO - Started process (PID=129738) to work on /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:17:26.954+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py for tasks to queue
+[2026-01-24T02:17:26.955+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:17:26.954+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:17:26.966+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:17:26.965+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py", line 6, in <module>
+    snowflake_conn_values = Variable.get(
+                            ^^^^^^^^^^^^^
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/variable.py", line 146, in get
+    obj = json.loads(var_val)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 2 column 19 (char 21)
+[2026-01-24T02:17:26.967+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:17:26.982+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py took 0.038 seconds
+[2026-01-24T02:17:57.362+0000] {processor.py:161} INFO - Started process (PID=129811) to work on /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:17:57.375+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py for tasks to queue
+[2026-01-24T02:17:57.377+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:17:57.376+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:17:57.396+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:17:57.394+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py", line 6, in <module>
+    snowflake_conn_values = Variable.get(
+                            ^^^^^^^^^^^^^
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/variable.py", line 146, in get
+    obj = json.loads(var_val)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 2 column 19 (char 21)
+[2026-01-24T02:17:57.396+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:17:57.413+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py took 0.058 seconds
+[2026-01-24T02:18:27.798+0000] {processor.py:161} INFO - Started process (PID=129829) to work on /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:18:27.804+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py for tasks to queue
+[2026-01-24T02:18:27.805+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:18:27.805+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:18:27.817+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:18:27.816+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py", line 6, in <module>
+    snowflake_conn_values = Variable.get(
+                            ^^^^^^^^^^^^^
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/variable.py", line 146, in get
+    obj = json.loads(var_val)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 2 column 19 (char 21)
+[2026-01-24T02:18:27.818+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:18:27.836+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py took 0.052 seconds
+[2026-01-24T02:18:58.483+0000] {processor.py:161} INFO - Started process (PID=129910) to work on /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:18:58.484+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py for tasks to queue
+[2026-01-24T02:18:58.485+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:18:58.484+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:18:58.497+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:18:58.495+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py", line 6, in <module>
+    snowflake_conn_values = Variable.get(
+                            ^^^^^^^^^^^^^
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/variable.py", line 146, in get
+    obj = json.loads(var_val)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 2 column 19 (char 21)
+[2026-01-24T02:18:58.497+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:18:58.511+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py took 0.033 seconds
+[2026-01-24T02:19:28.832+0000] {processor.py:161} INFO - Started process (PID=130107) to work on /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:19:28.833+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py for tasks to queue
+[2026-01-24T02:19:28.835+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:19:28.834+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:19:28.859+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:19:28.856+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py", line 6, in <module>
+    snowflake_conn_values = Variable.get(
+                            ^^^^^^^^^^^^^
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/variable.py", line 146, in get
+    obj = json.loads(var_val)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 2 column 19 (char 21)
+[2026-01-24T02:19:28.859+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:19:28.885+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py took 0.063 seconds
+[2026-01-24T02:19:59.345+0000] {processor.py:161} INFO - Started process (PID=130331) to work on /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:19:59.345+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py for tasks to queue
+[2026-01-24T02:19:59.346+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:19:59.346+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:19:59.358+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:19:59.356+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py", line 6, in <module>
+    snowflake_conn_values = Variable.get(
+                            ^^^^^^^^^^^^^
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/variable.py", line 146, in get
+    obj = json.loads(var_val)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 2 column 19 (char 21)
+[2026-01-24T02:19:59.358+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:19:59.373+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py took 0.037 seconds
+[2026-01-24T02:20:30.249+0000] {processor.py:161} INFO - Started process (PID=130438) to work on /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:20:30.251+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py for tasks to queue
+[2026-01-24T02:20:30.252+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:20:30.251+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:20:30.263+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:20:30.262+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py", line 6, in <module>
+    snowflake_conn_values = Variable.get(
+                            ^^^^^^^^^^^^^
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/variable.py", line 146, in get
+    obj = json.loads(var_val)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 2 column 19 (char 21)
+[2026-01-24T02:20:30.263+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:20:30.277+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py took 0.032 seconds
+[2026-01-24T02:21:01.223+0000] {processor.py:161} INFO - Started process (PID=130595) to work on /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:21:01.225+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py for tasks to queue
+[2026-01-24T02:21:01.226+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:21:01.225+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:21:01.238+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:21:01.237+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py", line 6, in <module>
+    snowflake_conn_values = Variable.get(
+                            ^^^^^^^^^^^^^
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/variable.py", line 146, in get
+    obj = json.loads(var_val)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 2 column 19 (char 21)
+[2026-01-24T02:21:01.239+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:21:01.255+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py took 0.039 seconds
+[2026-01-24T02:21:32.297+0000] {processor.py:161} INFO - Started process (PID=130696) to work on /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:21:32.299+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py for tasks to queue
+[2026-01-24T02:21:32.301+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:21:32.300+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:21:32.328+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:21:32.326+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py", line 6, in <module>
+    snowflake_conn_values = Variable.get(
+                            ^^^^^^^^^^^^^
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/variable.py", line 146, in get
+    obj = json.loads(var_val)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 2 column 19 (char 21)
+[2026-01-24T02:21:32.330+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:21:32.354+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py took 0.067 seconds
+[2026-01-24T02:22:03.071+0000] {processor.py:161} INFO - Started process (PID=130857) to work on /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:22:03.072+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py for tasks to queue
+[2026-01-24T02:22:03.072+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:22:03.072+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:22:03.084+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:22:03.083+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py", line 6, in <module>
+    snowflake_conn_values = Variable.get(
+                            ^^^^^^^^^^^^^
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/variable.py", line 146, in get
+    obj = json.loads(var_val)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 2 column 19 (char 21)
+[2026-01-24T02:22:03.085+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:22:03.099+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py took 0.033 seconds
+[2026-01-24T02:22:33.949+0000] {processor.py:161} INFO - Started process (PID=131038) to work on /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:22:33.954+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py for tasks to queue
+[2026-01-24T02:22:33.955+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:22:33.955+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:22:33.968+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:22:33.967+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py", line 6, in <module>
+    snowflake_conn_values = Variable.get(
+                            ^^^^^^^^^^^^^
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/variable.py", line 146, in get
+    obj = json.loads(var_val)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 2 column 19 (char 21)
+[2026-01-24T02:22:33.969+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:22:33.986+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py took 0.046 seconds
+[2026-01-24T02:23:04.583+0000] {processor.py:161} INFO - Started process (PID=131201) to work on /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:23:04.584+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py for tasks to queue
+[2026-01-24T02:23:04.585+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:23:04.585+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:23:04.599+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:23:04.598+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py", line 6, in <module>
+    snowflake_conn_values = Variable.get(
+                            ^^^^^^^^^^^^^
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/variable.py", line 146, in get
+    obj = json.loads(var_val)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 2 column 19 (char 21)
+[2026-01-24T02:23:04.600+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:23:04.614+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py took 0.043 seconds
+[2026-01-24T02:23:35.091+0000] {processor.py:161} INFO - Started process (PID=131303) to work on /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:23:35.092+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py for tasks to queue
+[2026-01-24T02:23:35.093+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:23:35.093+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:23:35.105+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:23:35.103+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py", line 6, in <module>
+    snowflake_conn_values = Variable.get(
+                            ^^^^^^^^^^^^^
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/variable.py", line 146, in get
+    obj = json.loads(var_val)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 2 column 19 (char 21)
+[2026-01-24T02:23:35.105+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:23:35.123+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py took 0.039 seconds
+[2026-01-24T02:24:05.979+0000] {processor.py:161} INFO - Started process (PID=131466) to work on /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:24:05.979+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py for tasks to queue
+[2026-01-24T02:24:05.980+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:24:05.980+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:24:05.992+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:24:05.990+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py", line 6, in <module>
+    snowflake_conn_values = Variable.get(
+                            ^^^^^^^^^^^^^
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/variable.py", line 146, in get
+    obj = json.loads(var_val)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 2 column 19 (char 21)
+[2026-01-24T02:24:05.992+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:24:06.007+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py took 0.033 seconds
+[2026-01-24T02:24:36.767+0000] {processor.py:161} INFO - Started process (PID=131559) to work on /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:24:36.772+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py for tasks to queue
+[2026-01-24T02:24:36.774+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:24:36.773+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:24:36.804+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:24:36.801+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py", line 6, in <module>
+    snowflake_conn_values = Variable.get(
+                            ^^^^^^^^^^^^^
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/variable.py", line 146, in get
+    obj = json.loads(var_val)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 2 column 19 (char 21)
+[2026-01-24T02:24:36.805+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:24:36.827+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py took 0.066 seconds
+[2026-01-24T02:25:07.744+0000] {processor.py:161} INFO - Started process (PID=131724) to work on /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:25:07.749+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py for tasks to queue
+[2026-01-24T02:25:07.750+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:25:07.750+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:25:07.764+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:25:07.763+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py", line 6, in <module>
+    snowflake_conn_values = Variable.get(
+                            ^^^^^^^^^^^^^
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/variable.py", line 146, in get
+    obj = json.loads(var_val)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 2 column 19 (char 21)
+[2026-01-24T02:25:07.765+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:25:07.783+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py took 0.049 seconds
+[2026-01-24T02:25:37.957+0000] {processor.py:161} INFO - Started process (PID=131819) to work on /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:25:37.962+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py for tasks to queue
+[2026-01-24T02:25:37.963+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:25:37.963+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:25:37.975+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:25:37.973+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py", line 6, in <module>
+    snowflake_conn_values = Variable.get(
+                            ^^^^^^^^^^^^^
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/variable.py", line 146, in get
+    obj = json.loads(var_val)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 2 column 19 (char 21)
+[2026-01-24T02:25:37.975+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:25:37.991+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py took 0.038 seconds
+[2026-01-24T02:26:08.280+0000] {processor.py:161} INFO - Started process (PID=132070) to work on /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:26:08.282+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py for tasks to queue
+[2026-01-24T02:26:08.285+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:26:08.284+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:26:08.310+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:26:08.308+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py", line 6, in <module>
+    snowflake_conn_values = Variable.get(
+                            ^^^^^^^^^^^^^
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/variable.py", line 146, in get
+    obj = json.loads(var_val)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 2 column 19 (char 21)
+[2026-01-24T02:26:08.311+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:26:08.329+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py took 0.067 seconds
+[2026-01-24T02:26:39.007+0000] {processor.py:161} INFO - Started process (PID=132163) to work on /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:26:39.013+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py for tasks to queue
+[2026-01-24T02:26:39.014+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:26:39.014+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:26:39.030+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:26:39.028+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py", line 6, in <module>
+    snowflake_conn_values = Variable.get(
+                            ^^^^^^^^^^^^^
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/variable.py", line 146, in get
+    obj = json.loads(var_val)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 2 column 19 (char 21)
+[2026-01-24T02:26:39.030+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:26:39.044+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py took 0.048 seconds
+[2026-01-24T02:27:09.745+0000] {processor.py:161} INFO - Started process (PID=132328) to work on /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:27:09.746+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py for tasks to queue
+[2026-01-24T02:27:09.747+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:27:09.746+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:27:09.758+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:27:09.757+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py", line 6, in <module>
+    snowflake_conn_values = Variable.get(
+                            ^^^^^^^^^^^^^
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/variable.py", line 146, in get
+    obj = json.loads(var_val)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 2 column 19 (char 21)
+[2026-01-24T02:27:09.759+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:27:09.775+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py took 0.035 seconds
+[2026-01-24T02:27:40.461+0000] {processor.py:161} INFO - Started process (PID=132544) to work on /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:27:40.466+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py for tasks to queue
+[2026-01-24T02:27:40.467+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:27:40.467+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:27:40.480+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:27:40.478+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py", line 6, in <module>
+    snowflake_conn_values = Variable.get(
+                            ^^^^^^^^^^^^^
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/variable.py", line 146, in get
+    obj = json.loads(var_val)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 2 column 19 (char 21)
+[2026-01-24T02:27:40.481+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:27:40.497+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py took 0.042 seconds
+[2026-01-24T02:28:11.331+0000] {processor.py:161} INFO - Started process (PID=132709) to work on /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:28:11.332+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py for tasks to queue
+[2026-01-24T02:28:11.333+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:28:11.333+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:28:11.345+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:28:11.343+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py", line 6, in <module>
+    snowflake_conn_values = Variable.get(
+                            ^^^^^^^^^^^^^
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/variable.py", line 146, in get
+    obj = json.loads(var_val)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 2 column 19 (char 21)
+[2026-01-24T02:28:11.345+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:28:11.359+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py took 0.033 seconds
+[2026-01-24T02:28:42.234+0000] {processor.py:161} INFO - Started process (PID=132819) to work on /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:28:42.234+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py for tasks to queue
+[2026-01-24T02:28:42.235+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:28:42.235+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:28:42.246+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:28:42.245+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py", line 6, in <module>
+    snowflake_conn_values = Variable.get(
+                            ^^^^^^^^^^^^^
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/variable.py", line 146, in get
+    obj = json.loads(var_val)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 2 column 19 (char 21)
+[2026-01-24T02:28:42.247+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:28:42.261+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py took 0.033 seconds
+[2026-01-24T02:29:12.390+0000] {processor.py:161} INFO - Started process (PID=133045) to work on /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:29:12.394+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py for tasks to queue
+[2026-01-24T02:29:12.395+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:29:12.395+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:29:12.411+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:29:12.407+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py", line 6, in <module>
+    snowflake_conn_values = Variable.get(
+                            ^^^^^^^^^^^^^
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/variable.py", line 146, in get
+    obj = json.loads(var_val)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 2 column 19 (char 21)
+[2026-01-24T02:29:12.412+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:29:12.445+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py took 0.060 seconds
+[2026-01-24T02:29:43.861+0000] {processor.py:161} INFO - Started process (PID=133171) to work on /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:29:43.867+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py for tasks to queue
+[2026-01-24T02:29:43.869+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:29:43.868+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:29:43.892+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:29:43.889+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py", line 6, in <module>
+    snowflake_conn_values = Variable.get(
+                            ^^^^^^^^^^^^^
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/variable.py", line 146, in get
+    obj = json.loads(var_val)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 2 column 19 (char 21)
+[2026-01-24T02:29:43.892+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:29:43.911+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py took 0.064 seconds
+[2026-01-24T02:30:14.147+0000] {processor.py:161} INFO - Started process (PID=133370) to work on /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:30:14.148+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py for tasks to queue
+[2026-01-24T02:30:14.149+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:30:14.149+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:30:14.165+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:30:14.163+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py", line 6, in <module>
+    snowflake_conn_values = Variable.get(
+                            ^^^^^^^^^^^^^
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/variable.py", line 146, in get
+    obj = json.loads(var_val)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 2 column 19 (char 21)
+[2026-01-24T02:30:14.165+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:30:14.182+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py took 0.043 seconds
+[2026-01-24T02:30:45.362+0000] {processor.py:161} INFO - Started process (PID=133560) to work on /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:30:45.368+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py for tasks to queue
+[2026-01-24T02:30:45.370+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:30:45.370+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:30:45.396+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:30:45.393+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py", line 6, in <module>
+    snowflake_conn_values = Variable.get(
+                            ^^^^^^^^^^^^^
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/variable.py", line 146, in get
+    obj = json.loads(var_val)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 2 column 19 (char 21)
+[2026-01-24T02:30:45.396+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:30:45.418+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py took 0.063 seconds
+[2026-01-24T02:31:16.483+0000] {processor.py:161} INFO - Started process (PID=133822) to work on /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:31:16.483+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py for tasks to queue
+[2026-01-24T02:31:16.484+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:31:16.484+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:31:16.495+0000] {logging_mixin.py:188} INFO - [2026-01-24T02:31:16.494+0000] {dagbag.py:355} ERROR - Failed to import: /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+Traceback (most recent call last):
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py", line 6, in <module>
+    snowflake_conn_values = Variable.get(
+                            ^^^^^^^^^^^^^
+  File "/home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/models/variable.py", line 146, in get
+    obj = json.loads(var_val)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 2 column 19 (char 21)
+[2026-01-24T02:31:16.495+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py
+[2026-01-24T02:31:16.512+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/test_variable_dag.py took 0.033 seconds

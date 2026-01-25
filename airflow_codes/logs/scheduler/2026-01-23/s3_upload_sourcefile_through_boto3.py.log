@@ -1,0 +1,109 @@
+[2026-01-23T09:02:04.094+0000] {processor.py:161} INFO - Started process (PID=68700) to work on /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:02:04.096+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py for tasks to queue
+[2026-01-23T09:02:04.098+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:02:04.097+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:02:04.124+0000] {processor.py:840} INFO - DAG(s) 's3_upload_sourcefile_through_boto3' retrieved from /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:02:04.503+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:02:04.502+0000] {override.py:1858} INFO - Created Permission View: can delete on DAG:s3_upload_sourcefile_through_boto3
+[2026-01-23T09:02:04.528+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:02:04.527+0000] {override.py:1858} INFO - Created Permission View: can edit on DAG:s3_upload_sourcefile_through_boto3
+[2026-01-23T09:02:04.547+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:02:04.546+0000] {override.py:1858} INFO - Created Permission View: can read on DAG:s3_upload_sourcefile_through_boto3
+[2026-01-23T09:02:04.548+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:02:04.547+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T09:02:04.565+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:02:04.565+0000] {dag.py:3111} INFO - Creating ORM DAG for s3_upload_sourcefile_through_boto3
+[2026-01-23T09:02:04.580+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:02:04.579+0000] {dag.py:3947} INFO - Setting next_dagrun for s3_upload_sourcefile_through_boto3 to None, run_after=None
+[2026-01-23T09:02:04.605+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py took 0.534 seconds
+[2026-01-23T09:02:35.498+0000] {processor.py:161} INFO - Started process (PID=68965) to work on /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:02:35.516+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py for tasks to queue
+[2026-01-23T09:02:35.517+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:02:35.517+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:02:35.529+0000] {processor.py:840} INFO - DAG(s) 's3_upload_sourcefile_through_boto3' retrieved from /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:02:35.548+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:02:35.548+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T09:02:35.566+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:02:35.566+0000] {dag.py:3947} INFO - Setting next_dagrun for s3_upload_sourcefile_through_boto3 to None, run_after=None
+[2026-01-23T09:02:35.592+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py took 0.102 seconds
+[2026-01-23T09:03:05.869+0000] {processor.py:161} INFO - Started process (PID=69060) to work on /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:03:05.888+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py for tasks to queue
+[2026-01-23T09:03:05.890+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:03:05.889+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:03:05.909+0000] {processor.py:840} INFO - DAG(s) 's3_upload_sourcefile_through_boto3' retrieved from /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:03:05.945+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:03:05.944+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T09:03:05.981+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:03:05.981+0000] {dag.py:3947} INFO - Setting next_dagrun for s3_upload_sourcefile_through_boto3 to None, run_after=None
+[2026-01-23T09:03:06.141+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py took 0.289 seconds
+[2026-01-23T09:03:36.743+0000] {processor.py:161} INFO - Started process (PID=69149) to work on /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:03:36.747+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py for tasks to queue
+[2026-01-23T09:03:36.749+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:03:36.748+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:03:36.773+0000] {processor.py:840} INFO - DAG(s) 's3_upload_sourcefile_through_boto3' retrieved from /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:03:36.822+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:03:36.821+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T09:03:37.098+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:03:37.098+0000] {dag.py:3947} INFO - Setting next_dagrun for s3_upload_sourcefile_through_boto3 to None, run_after=None
+[2026-01-23T09:03:37.164+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py took 0.443 seconds
+[2026-01-23T09:04:07.753+0000] {processor.py:161} INFO - Started process (PID=69236) to work on /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:04:07.779+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py for tasks to queue
+[2026-01-23T09:04:07.782+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:04:07.781+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:04:07.816+0000] {processor.py:840} INFO - DAG(s) 's3_upload_sourcefile_through_boto3' retrieved from /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:04:07.868+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:04:07.867+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T09:04:08.097+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:04:08.097+0000] {dag.py:3947} INFO - Setting next_dagrun for s3_upload_sourcefile_through_boto3 to None, run_after=None
+[2026-01-23T09:04:08.126+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py took 0.408 seconds
+[2026-01-23T09:04:38.387+0000] {processor.py:161} INFO - Started process (PID=69261) to work on /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:04:38.389+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py for tasks to queue
+[2026-01-23T09:04:38.393+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:04:38.391+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:04:38.416+0000] {processor.py:840} INFO - DAG(s) 's3_upload_sourcefile_through_boto3' retrieved from /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:04:38.564+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:04:38.563+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T09:04:38.581+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:04:38.581+0000] {dag.py:3947} INFO - Setting next_dagrun for s3_upload_sourcefile_through_boto3 to None, run_after=None
+[2026-01-23T09:04:38.633+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py took 0.277 seconds
+[2026-01-23T09:05:09.003+0000] {processor.py:161} INFO - Started process (PID=69411) to work on /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:05:09.027+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py for tasks to queue
+[2026-01-23T09:05:09.029+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:05:09.028+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:05:09.062+0000] {processor.py:840} INFO - DAG(s) 's3_upload_sourcefile_through_boto3' retrieved from /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:05:09.105+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:05:09.104+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T09:05:09.125+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:05:09.125+0000] {dag.py:3947} INFO - Setting next_dagrun for s3_upload_sourcefile_through_boto3 to None, run_after=None
+[2026-01-23T09:05:09.151+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py took 0.179 seconds
+[2026-01-23T09:05:39.436+0000] {processor.py:161} INFO - Started process (PID=69496) to work on /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:05:39.459+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py for tasks to queue
+[2026-01-23T09:05:39.461+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:05:39.460+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:05:39.474+0000] {processor.py:840} INFO - DAG(s) 's3_upload_sourcefile_through_boto3' retrieved from /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:05:39.496+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:05:39.495+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T09:05:39.516+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:05:39.515+0000] {dag.py:3947} INFO - Setting next_dagrun for s3_upload_sourcefile_through_boto3 to None, run_after=None
+[2026-01-23T09:05:39.540+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py took 0.120 seconds
+[2026-01-23T09:06:10.051+0000] {processor.py:161} INFO - Started process (PID=69583) to work on /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:06:10.055+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py for tasks to queue
+[2026-01-23T09:06:10.058+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:06:10.057+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:06:10.086+0000] {processor.py:840} INFO - DAG(s) 's3_upload_sourcefile_through_boto3' retrieved from /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:06:10.118+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:06:10.118+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T09:06:10.139+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:06:10.139+0000] {dag.py:3947} INFO - Setting next_dagrun for s3_upload_sourcefile_through_boto3 to None, run_after=None
+[2026-01-23T09:06:10.225+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py took 0.203 seconds
+[2026-01-23T09:06:40.655+0000] {processor.py:161} INFO - Started process (PID=69610) to work on /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:06:40.658+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py for tasks to queue
+[2026-01-23T09:06:40.661+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:06:40.660+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:06:40.683+0000] {processor.py:840} INFO - DAG(s) 's3_upload_sourcefile_through_boto3' retrieved from /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:06:40.704+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:06:40.704+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T09:06:40.723+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:06:40.722+0000] {dag.py:3947} INFO - Setting next_dagrun for s3_upload_sourcefile_through_boto3 to None, run_after=None
+[2026-01-23T09:06:40.746+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py took 0.123 seconds
+[2026-01-23T09:07:11.123+0000] {processor.py:161} INFO - Started process (PID=69823) to work on /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:07:11.144+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py for tasks to queue
+[2026-01-23T09:07:11.145+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:07:11.145+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:07:11.159+0000] {processor.py:840} INFO - DAG(s) 's3_upload_sourcefile_through_boto3' retrieved from /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:07:11.184+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:07:11.184+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T09:07:11.203+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:07:11.203+0000] {dag.py:3947} INFO - Setting next_dagrun for s3_upload_sourcefile_through_boto3 to None, run_after=None
+[2026-01-23T09:07:11.228+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py took 0.117 seconds
+[2026-01-23T09:07:41.593+0000] {processor.py:161} INFO - Started process (PID=69848) to work on /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:07:41.594+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py for tasks to queue
+[2026-01-23T09:07:41.595+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:07:41.594+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:07:41.604+0000] {processor.py:840} INFO - DAG(s) 's3_upload_sourcefile_through_boto3' retrieved from /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:07:41.623+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:07:41.623+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T09:07:41.642+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:07:41.640+0000] {dag.py:3947} INFO - Setting next_dagrun for s3_upload_sourcefile_through_boto3 to None, run_after=None
+[2026-01-23T09:07:41.792+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py took 0.206 seconds
+[2026-01-23T09:08:12.233+0000] {processor.py:161} INFO - Started process (PID=69997) to work on /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:08:12.260+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py for tasks to queue
+[2026-01-23T09:08:12.262+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:08:12.261+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:08:12.284+0000] {processor.py:840} INFO - DAG(s) 's3_upload_sourcefile_through_boto3' retrieved from /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:08:12.312+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:08:12.312+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T09:08:12.333+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:08:12.332+0000] {dag.py:3947} INFO - Setting next_dagrun for s3_upload_sourcefile_through_boto3 to None, run_after=None
+[2026-01-23T09:08:12.513+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py took 0.310 seconds
+[2026-01-23T09:08:42.986+0000] {processor.py:161} INFO - Started process (PID=70022) to work on /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:08:43.004+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py for tasks to queue
+[2026-01-23T09:08:43.006+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:08:43.005+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:08:43.021+0000] {processor.py:840} INFO - DAG(s) 's3_upload_sourcefile_through_boto3' retrieved from /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:08:43.045+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:08:43.045+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T09:08:43.193+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:08:43.192+0000] {dag.py:3947} INFO - Setting next_dagrun for s3_upload_sourcefile_through_boto3 to None, run_after=None
+[2026-01-23T09:08:43.253+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py took 0.280 seconds
+[2026-01-23T09:09:13.556+0000] {processor.py:161} INFO - Started process (PID=70113) to work on /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:09:13.574+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py for tasks to queue
+[2026-01-23T09:09:13.576+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:09:13.576+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:09:13.599+0000] {processor.py:840} INFO - DAG(s) 's3_upload_sourcefile_through_boto3' retrieved from /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py
+[2026-01-23T09:09:13.656+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:09:13.655+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T09:09:13.851+0000] {logging_mixin.py:188} INFO - [2026-01-23T09:09:13.850+0000] {dag.py:3947} INFO - Setting next_dagrun for s3_upload_sourcefile_through_boto3 to None, run_after=None
+[2026-01-23T09:09:13.906+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/s3_upload_sourcefile_through_boto3.py took 0.376 seconds

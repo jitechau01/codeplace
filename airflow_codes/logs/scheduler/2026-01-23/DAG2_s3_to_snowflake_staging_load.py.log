@@ -1,0 +1,193 @@
+[2026-01-23T12:40:36.622+0000] {processor.py:161} INFO - Started process (PID=102539) to work on /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:40:36.623+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py for tasks to queue
+[2026-01-23T12:40:36.624+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:40:36.623+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:40:36.638+0000] {processor.py:840} INFO - DAG(s) 'DAG2_s3_to_snowflake_staging_load' retrieved from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:40:36.749+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:40:36.749+0000] {override.py:1858} INFO - Created Permission View: can read on DAG:DAG2_s3_to_snowflake_staging_load
+[2026-01-23T12:40:36.764+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:40:36.764+0000] {override.py:1858} INFO - Created Permission View: can delete on DAG:DAG2_s3_to_snowflake_staging_load
+[2026-01-23T12:40:36.777+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:40:36.777+0000] {override.py:1858} INFO - Created Permission View: can edit on DAG:DAG2_s3_to_snowflake_staging_load
+[2026-01-23T12:40:36.778+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:40:36.777+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T12:40:36.788+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:40:36.788+0000] {dag.py:3111} INFO - Creating ORM DAG for DAG2_s3_to_snowflake_staging_load
+[2026-01-23T12:40:36.789+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:40:36.789+0000] {dag.py:3947} INFO - Setting next_dagrun for DAG2_s3_to_snowflake_staging_load to None, run_after=None
+[2026-01-23T12:40:36.811+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py took 0.197 seconds
+[2026-01-23T12:41:07.039+0000] {processor.py:161} INFO - Started process (PID=102635) to work on /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:41:07.040+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py for tasks to queue
+[2026-01-23T12:41:07.041+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:41:07.040+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:41:07.052+0000] {processor.py:840} INFO - DAG(s) 'DAG2_s3_to_snowflake_staging_load' retrieved from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:41:07.070+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:41:07.070+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T12:41:07.080+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:41:07.080+0000] {dag.py:3947} INFO - Setting next_dagrun for DAG2_s3_to_snowflake_staging_load to None, run_after=None
+[2026-01-23T12:41:07.099+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py took 0.066 seconds
+[2026-01-23T12:41:37.449+0000] {processor.py:161} INFO - Started process (PID=102687) to work on /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:41:37.451+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py for tasks to queue
+[2026-01-23T12:41:37.452+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:41:37.452+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:41:37.463+0000] {processor.py:840} INFO - DAG(s) 'DAG2_s3_to_snowflake_staging_load' retrieved from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:41:37.479+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:41:37.479+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T12:41:37.488+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:41:37.488+0000] {dag.py:3947} INFO - Setting next_dagrun for DAG2_s3_to_snowflake_staging_load to None, run_after=None
+[2026-01-23T12:41:37.509+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py took 0.070 seconds
+[2026-01-23T12:42:07.797+0000] {processor.py:161} INFO - Started process (PID=102755) to work on /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:42:07.798+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py for tasks to queue
+[2026-01-23T12:42:07.799+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:42:07.798+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:42:07.809+0000] {processor.py:840} INFO - DAG(s) 'DAG2_s3_to_snowflake_staging_load' retrieved from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:42:07.826+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:42:07.826+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T12:42:07.837+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:42:07.836+0000] {dag.py:3947} INFO - Setting next_dagrun for DAG2_s3_to_snowflake_staging_load to None, run_after=None
+[2026-01-23T12:42:07.857+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py took 0.065 seconds
+[2026-01-23T12:42:38.227+0000] {processor.py:161} INFO - Started process (PID=102848) to work on /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:42:38.232+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py for tasks to queue
+[2026-01-23T12:42:38.233+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:42:38.233+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:42:38.242+0000] {processor.py:840} INFO - DAG(s) 'DAG2_s3_to_snowflake_staging_load' retrieved from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:42:38.259+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:42:38.258+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T12:42:38.270+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:42:38.270+0000] {dag.py:3947} INFO - Setting next_dagrun for DAG2_s3_to_snowflake_staging_load to None, run_after=None
+[2026-01-23T12:42:38.291+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py took 0.068 seconds
+[2026-01-23T12:43:08.624+0000] {processor.py:161} INFO - Started process (PID=102935) to work on /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:43:08.629+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py for tasks to queue
+[2026-01-23T12:43:08.630+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:43:08.629+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:43:08.640+0000] {processor.py:840} INFO - DAG(s) 'DAG2_s3_to_snowflake_staging_load' retrieved from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:43:08.656+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:43:08.656+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T12:43:08.669+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:43:08.668+0000] {dag.py:3947} INFO - Setting next_dagrun for DAG2_s3_to_snowflake_staging_load to None, run_after=None
+[2026-01-23T12:43:08.691+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py took 0.072 seconds
+[2026-01-23T12:43:39.041+0000] {processor.py:161} INFO - Started process (PID=103172) to work on /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:43:39.044+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py for tasks to queue
+[2026-01-23T12:43:39.045+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:43:39.044+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:43:39.057+0000] {processor.py:840} INFO - DAG(s) 'DAG2_s3_to_snowflake_staging_load' retrieved from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:43:39.075+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:43:39.075+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T12:43:39.086+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:43:39.085+0000] {dag.py:3947} INFO - Setting next_dagrun for DAG2_s3_to_snowflake_staging_load to None, run_after=None
+[2026-01-23T12:43:39.110+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py took 0.081 seconds
+[2026-01-23T12:44:09.579+0000] {processor.py:161} INFO - Started process (PID=103259) to work on /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:44:09.581+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py for tasks to queue
+[2026-01-23T12:44:09.582+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:44:09.581+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:44:09.591+0000] {processor.py:840} INFO - DAG(s) 'DAG2_s3_to_snowflake_staging_load' retrieved from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:44:09.608+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:44:09.608+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T12:44:09.620+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:44:09.620+0000] {dag.py:3947} INFO - Setting next_dagrun for DAG2_s3_to_snowflake_staging_load to None, run_after=None
+[2026-01-23T12:44:09.643+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py took 0.069 seconds
+[2026-01-23T12:44:40.088+0000] {processor.py:161} INFO - Started process (PID=103352) to work on /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:44:40.089+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py for tasks to queue
+[2026-01-23T12:44:40.090+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:44:40.089+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:44:40.098+0000] {processor.py:840} INFO - DAG(s) 'DAG2_s3_to_snowflake_staging_load' retrieved from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:44:40.117+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:44:40.117+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T12:44:40.131+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:44:40.130+0000] {dag.py:3947} INFO - Setting next_dagrun for DAG2_s3_to_snowflake_staging_load to None, run_after=None
+[2026-01-23T12:44:40.155+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py took 0.071 seconds
+[2026-01-23T12:45:10.524+0000] {processor.py:161} INFO - Started process (PID=103386) to work on /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:45:10.529+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py for tasks to queue
+[2026-01-23T12:45:10.530+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:45:10.530+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:45:10.542+0000] {processor.py:840} INFO - DAG(s) 'DAG2_s3_to_snowflake_staging_load' retrieved from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:45:10.562+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:45:10.561+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T12:45:10.574+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:45:10.574+0000] {dag.py:3947} INFO - Setting next_dagrun for DAG2_s3_to_snowflake_staging_load to None, run_after=None
+[2026-01-23T12:45:10.594+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py took 0.076 seconds
+[2026-01-23T12:45:40.921+0000] {processor.py:161} INFO - Started process (PID=103477) to work on /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:45:40.923+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py for tasks to queue
+[2026-01-23T12:45:40.923+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:45:40.923+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:45:40.933+0000] {processor.py:840} INFO - DAG(s) 'DAG2_s3_to_snowflake_staging_load' retrieved from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:45:40.952+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:45:40.951+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T12:45:40.963+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:45:40.962+0000] {dag.py:3947} INFO - Setting next_dagrun for DAG2_s3_to_snowflake_staging_load to None, run_after=None
+[2026-01-23T12:45:40.985+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py took 0.068 seconds
+[2026-01-23T12:46:11.215+0000] {processor.py:161} INFO - Started process (PID=103511) to work on /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:46:11.217+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py for tasks to queue
+[2026-01-23T12:46:11.218+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:46:11.217+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:46:11.229+0000] {processor.py:840} INFO - DAG(s) 'DAG2_s3_to_snowflake_staging_load' retrieved from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:46:11.251+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:46:11.251+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T12:46:11.263+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:46:11.262+0000] {dag.py:3947} INFO - Setting next_dagrun for DAG2_s3_to_snowflake_staging_load to None, run_after=None
+[2026-01-23T12:46:11.284+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py took 0.074 seconds
+[2026-01-23T12:46:41.596+0000] {processor.py:161} INFO - Started process (PID=103603) to work on /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:46:41.601+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py for tasks to queue
+[2026-01-23T12:46:41.603+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:46:41.602+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:46:41.616+0000] {processor.py:840} INFO - DAG(s) 'DAG2_s3_to_snowflake_staging_load' retrieved from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:46:41.638+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:46:41.638+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T12:46:41.651+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:46:41.651+0000] {dag.py:3947} INFO - Setting next_dagrun for DAG2_s3_to_snowflake_staging_load to None, run_after=None
+[2026-01-23T12:46:41.675+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py took 0.088 seconds
+[2026-01-23T12:47:12.058+0000] {processor.py:161} INFO - Started process (PID=103646) to work on /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:47:12.062+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py for tasks to queue
+[2026-01-23T12:47:12.063+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:47:12.063+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:47:12.073+0000] {processor.py:840} INFO - DAG(s) 'DAG2_s3_to_snowflake_staging_load' retrieved from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:47:12.091+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:47:12.091+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T12:47:12.104+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:47:12.103+0000] {dag.py:3947} INFO - Setting next_dagrun for DAG2_s3_to_snowflake_staging_load to None, run_after=None
+[2026-01-23T12:47:12.129+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py took 0.080 seconds
+[2026-01-23T12:47:42.507+0000] {processor.py:161} INFO - Started process (PID=103745) to work on /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:47:42.512+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py for tasks to queue
+[2026-01-23T12:47:42.513+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:47:42.513+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:47:42.528+0000] {processor.py:840} INFO - DAG(s) 'DAG2_s3_to_snowflake_staging_load' retrieved from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:47:42.545+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:47:42.545+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T12:47:42.556+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:47:42.556+0000] {dag.py:3947} INFO - Setting next_dagrun for DAG2_s3_to_snowflake_staging_load to None, run_after=None
+[2026-01-23T12:47:42.577+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py took 0.078 seconds
+[2026-01-23T12:48:13.529+0000] {processor.py:161} INFO - Started process (PID=104015) to work on /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:48:13.530+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py for tasks to queue
+[2026-01-23T12:48:13.531+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:48:13.531+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:48:13.547+0000] {processor.py:840} INFO - DAG(s) 'DAG2_s3_to_snowflake_staging_load' retrieved from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:48:13.574+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:48:13.574+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T12:48:13.592+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:48:13.591+0000] {dag.py:3947} INFO - Setting next_dagrun for DAG2_s3_to_snowflake_staging_load to None, run_after=None
+[2026-01-23T12:48:13.619+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py took 0.096 seconds
+[2026-01-23T12:48:43.831+0000] {processor.py:161} INFO - Started process (PID=104116) to work on /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:48:43.833+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py for tasks to queue
+[2026-01-23T12:48:43.834+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:48:43.834+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:48:43.847+0000] {processor.py:840} INFO - DAG(s) 'DAG2_s3_to_snowflake_staging_load' retrieved from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:48:43.866+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:48:43.865+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T12:48:43.876+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:48:43.876+0000] {dag.py:3947} INFO - Setting next_dagrun for DAG2_s3_to_snowflake_staging_load to None, run_after=None
+[2026-01-23T12:48:43.897+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py took 0.073 seconds
+[2026-01-23T12:49:14.117+0000] {processor.py:161} INFO - Started process (PID=104204) to work on /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:49:14.119+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py for tasks to queue
+[2026-01-23T12:49:14.119+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:49:14.119+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:49:14.132+0000] {processor.py:840} INFO - DAG(s) 'DAG2_s3_to_snowflake_staging_load' retrieved from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:49:14.151+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:49:14.151+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T12:49:14.163+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:49:14.163+0000] {dag.py:3947} INFO - Setting next_dagrun for DAG2_s3_to_snowflake_staging_load to None, run_after=None
+[2026-01-23T12:49:14.186+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py took 0.074 seconds
+[2026-01-23T12:49:44.425+0000] {processor.py:161} INFO - Started process (PID=104363) to work on /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:49:44.431+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py for tasks to queue
+[2026-01-23T12:49:44.432+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:49:44.431+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:49:44.444+0000] {processor.py:840} INFO - DAG(s) 'DAG2_s3_to_snowflake_staging_load' retrieved from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:49:44.467+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:49:44.466+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T12:49:44.478+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:49:44.478+0000] {dag.py:3947} INFO - Setting next_dagrun for DAG2_s3_to_snowflake_staging_load to None, run_after=None
+[2026-01-23T12:49:44.502+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py took 0.086 seconds
+[2026-01-23T12:50:14.591+0000] {processor.py:161} INFO - Started process (PID=104521) to work on /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:50:14.597+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py for tasks to queue
+[2026-01-23T12:50:14.598+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:50:14.598+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:50:14.609+0000] {processor.py:840} INFO - DAG(s) 'DAG2_s3_to_snowflake_staging_load' retrieved from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:50:14.627+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:50:14.627+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T12:50:14.640+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:50:14.640+0000] {dag.py:3947} INFO - Setting next_dagrun for DAG2_s3_to_snowflake_staging_load to None, run_after=None
+[2026-01-23T12:50:14.673+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py took 0.090 seconds
+[2026-01-23T12:50:44.779+0000] {processor.py:161} INFO - Started process (PID=104794) to work on /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:50:44.784+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py for tasks to queue
+[2026-01-23T12:50:44.785+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:50:44.784+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:50:44.794+0000] {processor.py:840} INFO - DAG(s) 'DAG2_s3_to_snowflake_staging_load' retrieved from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:50:44.811+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:50:44.811+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T12:50:44.822+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:50:44.822+0000] {dag.py:3947} INFO - Setting next_dagrun for DAG2_s3_to_snowflake_staging_load to None, run_after=None
+[2026-01-23T12:50:44.842+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py took 0.068 seconds
+[2026-01-23T12:51:14.917+0000] {processor.py:161} INFO - Started process (PID=105033) to work on /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:51:14.918+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py for tasks to queue
+[2026-01-23T12:51:14.919+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:51:14.919+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:51:14.929+0000] {processor.py:840} INFO - DAG(s) 'DAG2_s3_to_snowflake_staging_load' retrieved from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:51:14.947+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:51:14.946+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T12:51:14.957+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:51:14.957+0000] {dag.py:3947} INFO - Setting next_dagrun for DAG2_s3_to_snowflake_staging_load to None, run_after=None
+[2026-01-23T12:51:14.979+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py took 0.068 seconds
+[2026-01-23T12:51:45.077+0000] {processor.py:161} INFO - Started process (PID=105335) to work on /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:51:45.078+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py for tasks to queue
+[2026-01-23T12:51:45.079+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:51:45.079+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:51:45.087+0000] {processor.py:840} INFO - DAG(s) 'DAG2_s3_to_snowflake_staging_load' retrieved from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:51:45.102+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:51:45.102+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T12:51:45.112+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:51:45.111+0000] {dag.py:3947} INFO - Setting next_dagrun for DAG2_s3_to_snowflake_staging_load to None, run_after=None
+[2026-01-23T12:51:45.133+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py took 0.060 seconds
+[2026-01-23T12:52:15.281+0000] {processor.py:161} INFO - Started process (PID=105429) to work on /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:52:15.286+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py for tasks to queue
+[2026-01-23T12:52:15.288+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:52:15.287+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:52:15.301+0000] {processor.py:840} INFO - DAG(s) 'DAG2_s3_to_snowflake_staging_load' retrieved from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:52:15.319+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:52:15.319+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T12:52:15.332+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:52:15.332+0000] {dag.py:3947} INFO - Setting next_dagrun for DAG2_s3_to_snowflake_staging_load to None, run_after=None
+[2026-01-23T12:52:15.353+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py took 0.080 seconds
+[2026-01-23T12:52:45.451+0000] {processor.py:161} INFO - Started process (PID=105521) to work on /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:52:45.456+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py for tasks to queue
+[2026-01-23T12:52:45.457+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:52:45.457+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:52:45.472+0000] {processor.py:840} INFO - DAG(s) 'DAG2_s3_to_snowflake_staging_load' retrieved from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:52:45.492+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:52:45.492+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T12:52:45.505+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:52:45.505+0000] {dag.py:3947} INFO - Setting next_dagrun for DAG2_s3_to_snowflake_staging_load to None, run_after=None
+[2026-01-23T12:52:45.527+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py took 0.083 seconds
+[2026-01-23T12:53:15.623+0000] {processor.py:161} INFO - Started process (PID=105548) to work on /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:53:15.624+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py for tasks to queue
+[2026-01-23T12:53:15.625+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:53:15.624+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:53:15.636+0000] {processor.py:840} INFO - DAG(s) 'DAG2_s3_to_snowflake_staging_load' retrieved from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:53:15.654+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:53:15.653+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T12:53:15.664+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:53:15.664+0000] {dag.py:3947} INFO - Setting next_dagrun for DAG2_s3_to_snowflake_staging_load to None, run_after=None
+[2026-01-23T12:53:15.687+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py took 0.069 seconds
+[2026-01-23T12:53:45.808+0000] {processor.py:161} INFO - Started process (PID=105646) to work on /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:53:45.813+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py for tasks to queue
+[2026-01-23T12:53:45.814+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:53:45.813+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:53:45.823+0000] {processor.py:840} INFO - DAG(s) 'DAG2_s3_to_snowflake_staging_load' retrieved from /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py
+[2026-01-23T12:53:45.838+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:53:45.838+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-01-23T12:53:45.848+0000] {logging_mixin.py:188} INFO - [2026-01-23T12:53:45.847+0000] {dag.py:3947} INFO - Setting next_dagrun for DAG2_s3_to_snowflake_staging_load to None, run_after=None
+[2026-01-23T12:53:45.869+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/airflow_codes/dags/DAG2_s3_to_snowflake_staging_load.py took 0.067 seconds

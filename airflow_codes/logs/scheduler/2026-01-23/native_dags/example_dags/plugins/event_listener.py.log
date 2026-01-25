@@ -1,0 +1,5 @@
+[2026-01-23T04:29:19.515+0000] {processor.py:161} INFO - Started process (PID=12589) to work on /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/plugins/event_listener.py
+[2026-01-23T04:29:19.518+0000] {processor.py:830} INFO - Processing file /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/plugins/event_listener.py for tasks to queue
+[2026-01-23T04:29:19.522+0000] {logging_mixin.py:188} INFO - [2026-01-23T04:29:19.521+0000] {dagbag.py:545} INFO - Filling up the DagBag from /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/plugins/event_listener.py
+[2026-01-23T04:29:19.526+0000] {processor.py:842} WARNING - No viable dags retrieved from /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/plugins/event_listener.py
+[2026-01-23T04:29:19.540+0000] {processor.py:183} INFO - Processing /home/cloud/codeplace/mvenv/lib/python3.12/site-packages/airflow/example_dags/plugins/event_listener.py took 0.043 seconds
