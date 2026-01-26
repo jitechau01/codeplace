@@ -1,0 +1,64 @@
+[2026-01-26T09:16:42.953+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-01-26T09:16:43.048+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: Dag3_dbt_VW_PROJECT_INDICATION_FLAT.dbt_tasks.dbt_debug manual__2026-01-26T09:16:40.485298+00:00 [queued]>
+[2026-01-26T09:16:43.055+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: Dag3_dbt_VW_PROJECT_INDICATION_FLAT.dbt_tasks.dbt_debug manual__2026-01-26T09:16:40.485298+00:00 [queued]>
+[2026-01-26T09:16:43.055+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-01-26T09:16:43.078+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): dbt_tasks.dbt_debug> on 2026-01-26 09:16:40.485298+00:00
+[2026-01-26T09:16:43.082+0000] {standard_task_runner.py:64} INFO - Started process 264959 to run task
+[2026-01-26T09:16:43.087+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'Dag3_dbt_VW_PROJECT_INDICATION_FLAT', 'dbt_tasks.dbt_debug', 'manual__2026-01-26T09:16:40.485298+00:00', '--job-id', '47', '--raw', '--subdir', 'DAGS_FOLDER/Dag3_dbt_VW_PROJECT_INDICATION_FLAT.py', '--cfg-path', '/tmp/tmp0yea38t3']
+[2026-01-26T09:16:43.089+0000] {standard_task_runner.py:91} INFO - Job 47: Subtask dbt_tasks.dbt_debug
+[2026-01-26T09:16:43.149+0000] {task_command.py:426} INFO - Running <TaskInstance: Dag3_dbt_VW_PROJECT_INDICATION_FLAT.dbt_tasks.dbt_debug manual__2026-01-26T09:16:40.485298+00:00 [running]> on host DESKTOP-OGBECNS.localdomain
+[2026-01-26T09:16:43.235+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='Dag3_dbt_VW_PROJECT_INDICATION_FLAT' AIRFLOW_CTX_TASK_ID='dbt_tasks.dbt_debug' AIRFLOW_CTX_EXECUTION_DATE='2026-01-26T09:16:40.485298+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-01-26T09:16:40.485298+00:00'
+[2026-01-26T09:16:43.236+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-01-26T09:16:43.258+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-01-26T09:16:43.260+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'dbt debug --project-dir /home/cloud/codeplace/p_360 --profiles-dir ~/.dbt']
+[2026-01-26T09:16:43.267+0000] {subprocess.py:86} INFO - Output:
+[2026-01-26T09:16:46.255+0000] {subprocess.py:93} INFO - [0m09:16:46  Running with dbt=1.11.2
+[2026-01-26T09:16:46.276+0000] {subprocess.py:93} INFO - [0m09:16:46  dbt version: 1.11.2
+[2026-01-26T09:16:46.277+0000] {subprocess.py:93} INFO - [0m09:16:46  python version: 3.12.3
+[2026-01-26T09:16:46.277+0000] {subprocess.py:93} INFO - [0m09:16:46  python path: /home/cloud/codeplace/mvenv/bin/python3
+[2026-01-26T09:16:46.278+0000] {subprocess.py:93} INFO - [0m09:16:46  os info: Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39
+[2026-01-26T09:16:47.487+0000] {subprocess.py:93} INFO - [0m09:16:47  Using profiles dir at /home/cloud/.dbt
+[2026-01-26T09:16:47.488+0000] {subprocess.py:93} INFO - [0m09:16:47  Using profiles.yml file at /home/cloud/.dbt/profiles.yml
+[2026-01-26T09:16:47.488+0000] {subprocess.py:93} INFO - [0m09:16:47  Using dbt_project.yml file at /home/cloud/codeplace/p_360/dbt_project.yml
+[2026-01-26T09:16:47.489+0000] {subprocess.py:93} INFO - [0m09:16:47  adapter type: snowflake
+[2026-01-26T09:16:47.490+0000] {subprocess.py:93} INFO - [0m09:16:47  adapter version: 1.11.1
+[2026-01-26T09:16:47.660+0000] {subprocess.py:93} INFO - [0m09:16:47  Configuration:
+[2026-01-26T09:16:47.661+0000] {subprocess.py:93} INFO - [0m09:16:47    profiles.yml file [[32mOK found and valid[0m]
+[2026-01-26T09:16:47.661+0000] {subprocess.py:93} INFO - [0m09:16:47    dbt_project.yml file [[32mOK found and valid[0m]
+[2026-01-26T09:16:47.662+0000] {subprocess.py:93} INFO - [0m09:16:47  Required dependencies:
+[2026-01-26T09:16:47.667+0000] {subprocess.py:93} INFO - [0m09:16:47   - git [[32mOK found[0m]
+[2026-01-26T09:16:47.668+0000] {subprocess.py:93} INFO - 
+[2026-01-26T09:16:47.668+0000] {subprocess.py:93} INFO - [0m09:16:47  Connection:
+[2026-01-26T09:16:47.669+0000] {subprocess.py:93} INFO - [0m09:16:47    account: YRTBCZY-QP62418
+[2026-01-26T09:16:47.669+0000] {subprocess.py:93} INFO - [0m09:16:47    user: admin
+[2026-01-26T09:16:47.670+0000] {subprocess.py:93} INFO - [0m09:16:47    database: working
+[2026-01-26T09:16:47.671+0000] {subprocess.py:93} INFO - [0m09:16:47    warehouse: compute_wh
+[2026-01-26T09:16:47.671+0000] {subprocess.py:93} INFO - [0m09:16:47    role: accountadmin
+[2026-01-26T09:16:47.672+0000] {subprocess.py:93} INFO - [0m09:16:47    schema: public
+[2026-01-26T09:16:47.673+0000] {subprocess.py:93} INFO - [0m09:16:47    authenticator: None
+[2026-01-26T09:16:47.673+0000] {subprocess.py:93} INFO - [0m09:16:47    oauth_client_id: None
+[2026-01-26T09:16:47.674+0000] {subprocess.py:93} INFO - [0m09:16:47    query_tag: None
+[2026-01-26T09:16:47.675+0000] {subprocess.py:93} INFO - [0m09:16:47    client_session_keep_alive: False
+[2026-01-26T09:16:47.675+0000] {subprocess.py:93} INFO - [0m09:16:47    host: None
+[2026-01-26T09:16:47.676+0000] {subprocess.py:93} INFO - [0m09:16:47    port: None
+[2026-01-26T09:16:47.677+0000] {subprocess.py:93} INFO - [0m09:16:47    proxy_host: None
+[2026-01-26T09:16:47.677+0000] {subprocess.py:93} INFO - [0m09:16:47    proxy_port: None
+[2026-01-26T09:16:47.678+0000] {subprocess.py:93} INFO - [0m09:16:47    protocol: None
+[2026-01-26T09:16:47.678+0000] {subprocess.py:93} INFO - [0m09:16:47    connect_retries: 1
+[2026-01-26T09:16:47.679+0000] {subprocess.py:93} INFO - [0m09:16:47    connect_timeout: None
+[2026-01-26T09:16:47.680+0000] {subprocess.py:93} INFO - [0m09:16:47    retry_on_database_errors: False
+[2026-01-26T09:16:47.681+0000] {subprocess.py:93} INFO - [0m09:16:47    retry_all: False
+[2026-01-26T09:16:47.682+0000] {subprocess.py:93} INFO - [0m09:16:47    insecure_mode: False
+[2026-01-26T09:16:47.682+0000] {subprocess.py:93} INFO - [0m09:16:47    reuse_connections: True
+[2026-01-26T09:16:47.683+0000] {subprocess.py:93} INFO - [0m09:16:47    s3_stage_vpce_dns_name: None
+[2026-01-26T09:16:47.684+0000] {subprocess.py:93} INFO - [0m09:16:47    platform_detection_timeout_seconds: 0.0
+[2026-01-26T09:16:47.685+0000] {subprocess.py:93} INFO - [0m09:16:47  Registered adapter: snowflake=1.11.1
+[2026-01-26T09:16:49.739+0000] {subprocess.py:93} INFO - [0m09:16:49    Connection test: [[32mOK connection ok[0m]
+[2026-01-26T09:16:49.740+0000] {subprocess.py:93} INFO - 
+[2026-01-26T09:16:49.740+0000] {subprocess.py:93} INFO - [0m09:16:49  [32mAll checks passed![0m
+[2026-01-26T09:16:52.161+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-01-26T09:16:52.162+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-01-26T09:16:52.183+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=Dag3_dbt_VW_PROJECT_INDICATION_FLAT, task_id=dbt_tasks.dbt_debug, run_id=manual__2026-01-26T09:16:40.485298+00:00, execution_date=20260126T091640, start_date=20260126T091643, end_date=20260126T091652
+[2026-01-26T09:16:52.215+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-01-26T09:16:52.226+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-01-26T09:16:52.234+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

@@ -1,0 +1,5 @@
+models:
+  - name: vw_project_indication_flat
+    config:
+      materialized: view
+      schema: DP_RDPORTFOLIO360

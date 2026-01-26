@@ -1,0 +1,5 @@
+packages:
+  - name: dbt_semantic_view
+    package: Snowflake-Labs/dbt_semantic_view
+    version: 1.0.0
+sha1_hash: 9079a6b68d7578560ef58938a4f22004bebd9ec1
